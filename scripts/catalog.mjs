@@ -24,8 +24,10 @@ export const cats = {
   'coding-agents': ['Cross-service coding agents and kernels', '跨服务编程 Agent 与计算内核']
 };
 export const fields = Object.keys(json('data/blueprints.json')[0]);
-export const link = (source='github', medium='readme', campaign=repo) =>
-  'https://beatapi.io/gpt-6-3-astra-api?' + new URLSearchParams({utm_source:source,utm_medium:medium,utm_campaign:campaign});
+export const link = (source='github', medium='readme', campaign=repo, pathname='/gpt-6-3-astra-api') =>
+  'https://beatapi.io' + pathname + '?' + new URLSearchParams({utm_source:source,utm_medium:medium,utm_campaign:campaign});
+export const galleryLink = (source='github', medium='readme', campaign=repo) =>
+  link(source, medium, campaign, '/gpt-6-3-astra-prompts');
 export const contract = json('data/contract.json');
 export const all = () => [...json('data/cases.json'), ...json('data/blueprints.json')];
 export const smoke = fs.existsSync(path.join(root,'.isolated-smoke-run')) && process.env.ASTRA_SMOKE === '1';
@@ -67,7 +69,7 @@ export function validateRows(rows) {
     assert(r.source_metadata && typeof r.source_metadata==='object' && !Array.isArray(r.source_metadata));
     for(const url of [r.interactive_demo_url,r.direct_video_url,...r.source_metadata.secondary_urls||[]].filter(Boolean)) safeUrl(url);
     if (r.media_preview) safeUrl(r.media_preview);
-    assert(!/(?:6[.-]3[- ]sol|^\s*keywords\s*:)/im.test([r.title,r.prompt_text,r.notes,r.notes_zh].join('\n')),'Unexpected model or keyword block');
+    assert(!/(?:6[.-]3[- ]sol\b|^\s*keywords\s*:)/im.test([r.title,r.prompt_text,r.notes,r.notes_zh].join('\n')),'Unexpected model or keyword block');
     assert(!r.source_date || /^\d{4}-\d\d-\d\d(?:T[\d:.+-]+Z?)?$/.test(r.source_date),'Bad source date');
     let source;
     if (r.prompt_status === 'blueprint') {

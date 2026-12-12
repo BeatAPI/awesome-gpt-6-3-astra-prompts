@@ -2,7 +2,7 @@
 
 # Dolly through a miniature arcade
 
-BeatAPI Engineering Blueprint · BeatAPI · Blender & Three.js cinematics
+BeatAPI Engineering Blueprint · BeatAPI · 3D & Blender
 
 BeatAPI original • [collection](../README.md)
 
@@ -20,4 +20,4 @@ SHA-256 · `a1879d470d5736060e4f6577bc176f50e94a90ae24e44c26ed6518887d4d813d`
 
 BeatAPI Engineering Blueprint. Target workflow and acceptance criteria; no measured model result.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)

@@ -2,17 +2,19 @@
 
 # Walking through a Song-dynasty street from the Qingming scroll
 
-Verbatim prompt · @Khazix0918 · Blender & Three.js cinematics
+Verbatim prompt · @Khazix0918 · 3D & Blender
 
 <a href="https://x.com/Khazix0918/status/2131535183144996911">@Khazix0918</a>
 
 Source date: 2026-12-11
 
+Observed engagement: 186.3K+ views (video post) + 70.6K views (full X Article, as of 2026-12-12)
+
 Media duration: 60s
 
-<a href="https://pbs.twimg.com/ext_tw_video_thumb/2131543046588354560/pu/img/fuV8DPSfsxIH6ozQ?format=jpg&amp;name=medium"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131543046588354560/pu/img/fuV8DPSfsxIH6ozQ?format=jpg&amp;name=medium" alt="Source-hosted static preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-qingming-scroll-blender-406960b30763.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-qingming-scroll-blender-406960b30763.webp" alt="Walking through a Song-dynasty street from the Qingming scroll preview" width="640"></a>
 
-<a href="https://video.twimg.com/ext_tw_video/2131543046588354560/pu/vid/avc1/1280x720/CUAaYl751u5byQV0.mp4?tag=12">Watch the source-hosted video</a>
+<a href="https://video.twimg.com/ext_tw_video/2131543046588354560/pu/vid/avc1/1280x720/CUAaYl751u5byQV0.mp4?tag=12">Watch the source-hosted MP4 video</a>
 
 <a href="https://x.com/Khazix0918/status/2131543712190837060">Supporting source</a>
 
@@ -30,4 +32,4 @@ SHA-256 · `652df1a9eed25e2df4a6a0e6f31cd1b4ba19f76bbca70fa60ba2bc88b376082a`
 
 The first prompt specifies the bridge, river and markets in the Qingming scroll. The follow-up asks reviewers to flag shots that still look computer-generated.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)

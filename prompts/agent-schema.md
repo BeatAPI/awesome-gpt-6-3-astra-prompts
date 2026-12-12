@@ -2,7 +2,7 @@
 
 # Roll out a compatible field across three services
 
-BeatAPI Engineering Blueprint · BeatAPI · Cross-service coding agents and kernels
+BeatAPI Engineering Blueprint · BeatAPI · Coding & C++ Cinema
 
 BeatAPI original • [collection](../README.md)
 
@@ -20,4 +20,4 @@ SHA-256 · `97db49d82300c34c0a02dcd84864528a01585857c2b902c3aa85d22544327d48`
 
 BeatAPI Engineering Blueprint. Target workflow and acceptance criteria; no measured model result.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)

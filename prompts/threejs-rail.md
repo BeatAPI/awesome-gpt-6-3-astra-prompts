@@ -2,7 +2,7 @@
 
 # Keep a Three.js rail shot smooth
 
-BeatAPI Engineering Blueprint · BeatAPI · Blender & Three.js cinematics
+BeatAPI Engineering Blueprint · BeatAPI · 3D & Blender
 
 BeatAPI original • [collection](../README.md)
 
@@ -20,4 +20,4 @@ SHA-256 · `4f9e7dc0ee451a94b9e0f2fca9491e5781b386ab2e42771cf2d5dbc6b25eff2d`
 
 BeatAPI Engineering Blueprint. Target workflow and acceptance criteria; no measured model result.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)

@@ -2,19 +2,21 @@
 
 # Editing a launch film in one persistent Codex thread
 
-Verbatim prompt · @dkundel · Persistent Mode and Clock budgets
+Verbatim prompt · @dkundel · Persistent Mode
 
 <a href="https://x.com/dkundel/status/2131522632688291959">@dkundel</a>
 
 Source date: 2026-12-11
 
+Observed engagement: 9.4M views on @OpenAI launch film · 1M views on @OpenAIDevs · 28.8K views on @dkundel breakdown article
+
 Clock budget: 6.5h
 
 Media duration: 52s
 
-<a href="https://pbs.twimg.com/amplify_video_thumb/2131513768555257856/img/zWa-o6SzOFrKrnhc?format=jpg&amp;name=medium"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513768555257856/img/zWa-o6SzOFrKrnhc?format=jpg&amp;name=medium" alt="Source-hosted static preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-launch-film-persistent-11d74a454b63.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-launch-film-persistent-11d74a454b63.webp" alt="Editing a launch film in one persistent Codex thread preview" width="640"></a>
 
-<a href="https://video.twimg.com/amplify_video/2131513768555257856/vid/avc1/3840x2160/amLR--zk6PmIpmng.mp4?tag=29">Watch the source-hosted video</a>
+<a href="https://video.twimg.com/amplify_video/2131513768555257856/vid/avc1/3840x2160/amLR--zk6PmIpmng.mp4?tag=29">Watch the source-hosted MP4 video</a>
 
 <a href="https://x.com/OpenAI/status/2131466959531442389">Supporting source</a>
 
@@ -37,4 +39,4 @@ SHA-256 · `944c8daef482d1fdff03ec655be13c043a642f5d2bf3aa6ac0943a962aec672d`
 
 The published prompts cover the film edit. The accompanying account describes spotting a frame-rate mismatch in the piano footage and selecting music to fit the cut.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)

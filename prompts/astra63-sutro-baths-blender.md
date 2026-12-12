@@ -2,15 +2,17 @@
 
 # Sutro Baths before the fire: a 60-second Blender fly-through
 
-Verbatim prompt · @sharifshameem · Blender & Three.js cinematics
+Verbatim prompt · @sharifshameem · 3D & Blender
 
 <a href="https://x.com/sharifshameem/status/2131470229683548483">@sharifshameem</a>
 
 Source date: 2026-12-11
 
+Observed engagement: 976.9K views · 8.8K likes · 937 reposts · 3.1K bookmarks (as of 2026-12-12)
+
 Media duration: 60s
 
-<a href="https://pbs.twimg.com/amplify_video_thumb/2131475520286326784/img/JNVMCLcgV3DeC7ul?format=jpg&amp;name=medium"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475520286326784/img/JNVMCLcgV3DeC7ul?format=jpg&amp;name=medium" alt="Source-hosted static preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sutro-baths-blender-7e3e6d73d6e3.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sutro-baths-blender-7e3e6d73d6e3.webp" alt="Sutro Baths before the fire: a 60-second Blender fly-through preview" width="640"></a>
 
 <a href="https://x.com/sharifshameem/status/2131472455046930477">Supporting source</a>
 
@@ -32,4 +34,4 @@ SHA-256 · `5301fbefda74d83dae501c864a210153a6566a1df40fff817af84075302abfb2`
 
 The creator supplied two prompts. One asks for a fly-through based on historical photographs of Sutro Baths, and the other asks for a visual review of the render.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)

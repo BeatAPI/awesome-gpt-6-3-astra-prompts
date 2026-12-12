@@ -2,7 +2,7 @@
 
 # Measure clap-to-flash alignment
 
-BeatAPI Engineering Blueprint · BeatAPI · Native audio and video review
+BeatAPI Engineering Blueprint · BeatAPI · Native Audio & Video
 
 BeatAPI original • [collection](../README.md)
 
@@ -18,4 +18,4 @@ SHA-256 · `0429ca5d18cb84e78620fbed229c40fd84a42991d8c8347884026e9609baedd7`
 
 BeatAPI Engineering Blueprint. Target workflow and acceptance criteria; no measured model result.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)

@@ -2,17 +2,19 @@
 
 # A dusk drive through a forest in a custom GPU renderer
 
-Verbatim prompt · @dkundel · Persistent Mode and Clock budgets
+Verbatim prompt · @dkundel · Persistent Mode
 
 <a href="https://x.com/dkundel/status/2131537806073684464">@dkundel</a>
 
 Source date: 2026-12-11
 
+Observed engagement: 21K views · 328 likes · 32 reposts · 225 bookmarks (as of 2026-12-12)
+
 Clock budget: 6h
 
 Media duration: 40s
 
-<a href="https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF?format=jpg&amp;name=medium"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF?format=jpg&amp;name=medium" alt="Source-hosted static preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-custom-gpu-renderer-forest-pov-3d9b30e1e91b.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-custom-gpu-renderer-forest-pov-3d9b30e1e91b.webp" alt="A dusk drive through a forest in a custom GPU renderer preview" width="640"></a>
 
 ## Disclosed prompt
 
@@ -24,4 +26,4 @@ SHA-256 · `d88dde9aa66760ca4c5ec7883977b6a39b3095e4f325f4ffb359742c50797eb1`
 
 The prompt gives the agent six hours to build a GPU renderer for a dusk drive. It specifies the view from inside the car and the lighting through the trees.
 
-[Back to the gallery](../README.md) · [Model reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
