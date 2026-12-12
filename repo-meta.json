@@ -1,0 +1,26 @@
+{
+  "name": "awesome-gpt-6-3-astra-prompts",
+  "description": "GPT-6.3 Astra prompts and engineering blueprints for Blender cinematics, persistent agents, native media review and cross-service coding.",
+  "topics": [
+    "gpt-6-3-astra",
+    "prompts",
+    "prompt-engineering",
+    "blender",
+    "threejs",
+    "3d-rendering",
+    "cinematography",
+    "persistent-mode",
+    "blender-agent",
+    "coding-agents",
+    "agent-workflows",
+    "audio-video",
+    "multimodal",
+    "mcp",
+    "responses-api",
+    "long-context",
+    "benchmarks",
+    "reproducibility",
+    "graphics-programming",
+    "beatapi"
+  ]
+}

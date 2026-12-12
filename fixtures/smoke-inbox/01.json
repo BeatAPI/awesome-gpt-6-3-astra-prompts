@@ -1,0 +1,16 @@
+{
+  "cases": [
+    {
+      "title": "Offline smoke json",
+      "slug": "smoke-json",
+      "category": "blender-3d-cinematic",
+      "creator_handle": "Fixture only",
+      "source_url": "https://example.invalid/smoke/json",
+      "prompt_text": "Synthetic parser test, keep \"quotes\".\nSecond line: 三维测试 json.",
+      "prompt_status": "verbatim",
+      "clock_budget": "4h",
+      "is_3d_featured": true,
+      "notes": "Offline parser fixture for json."
+    }
+  ]
+}

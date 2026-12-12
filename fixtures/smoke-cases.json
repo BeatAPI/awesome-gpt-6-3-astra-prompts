@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Offline smoke json",
+    "slug": "smoke-json",
+    "category": "blender-3d-cinematic",
+    "creator_handle": "Fixture only",
+    "source_url": "https://example.invalid/smoke/json",
+    "prompt_text": "Synthetic parser test, keep \"quotes\".\nSecond line: 三维测试 json.",
+    "prompt_status": "verbatim",
+    "clock_budget": "4h",
+    "is_3d_featured": true,
+    "notes": "Offline parser fixture for json."
+  },
+  {
+    "title": "Offline smoke jsonl",
+    "slug": "smoke-jsonl",
+    "category": "coding-agents",
+    "creator_handle": "Fixture only",
+    "source_url": "https://example.invalid/smoke/jsonl",
+    "prompt_text": "Synthetic parser test, keep \"quotes\".\nSecond line: 三维测试 jsonl.",
+    "prompt_status": "creator-stated",
+    "clock_budget": "4h",
+    "is_3d_featured": false,
+    "notes": "Offline parser fixture for jsonl."
+  },
+  {
+    "title": "Offline smoke csv",
+    "slug": "smoke-csv",
+    "category": "native-audio-video",
+    "creator_handle": "Fixture only",
+    "source_url": "https://example.invalid/smoke/csv",
+    "prompt_text": "Synthetic parser test, keep \"quotes\".\nSecond line: 三维测试 csv.",
+    "prompt_status": "verbatim",
+    "clock_budget": "4h",
+    "is_3d_featured": false,
+    "notes": "Offline parser fixture for csv."
+  },
+  {
+    "title": "Offline smoke markdown",
+    "slug": "smoke-markdown",
+    "category": "persistent-mode",
+    "creator_handle": "Fixture only",
+    "source_url": "https://example.invalid/smoke/markdown",
+    "prompt_text": "Synthetic parser test, keep \"quotes\".\nSecond line: 三维测试 markdown.",
+    "prompt_status": "creator-stated",
+    "clock_budget": "4h",
+    "is_3d_featured": false,
+    "notes": "Offline parser fixture for markdown."
+  }
+]

@@ -1,0 +1,3 @@
+"title","slug","category","creator_handle","source_url","prompt_text","prompt_status","clock_budget","is_3d_featured","notes"
+"Offline smoke csv","smoke-csv","native-audio-video","Fixture only","https://example.invalid/smoke/csv","Synthetic parser test, keep ""quotes"".
+Second line: 三维测试 csv.","verbatim","4h","false","Offline parser fixture for csv."

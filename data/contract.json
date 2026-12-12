@@ -1,0 +1,73 @@
+{
+  "model": "gpt-6.3-astra",
+  "date": "2026-12-12",
+  "context": 1050000,
+  "max_output": 128000,
+  "threshold": 272000,
+  "meters": [
+    "input",
+    "cached_input",
+    "cache_write",
+    "output"
+  ],
+  "rates": [
+    [
+      2,
+      0.1,
+      2.5,
+      10
+    ],
+    [
+      4,
+      0.2,
+      5,
+      15
+    ]
+  ],
+  "standard": [
+    [
+      8,
+      0.4,
+      10,
+      40
+    ],
+    [
+      16,
+      0.8,
+      20,
+      60
+    ]
+  ],
+  "clients": {
+    "Claude Code": {
+      "base_url": "https://api.beatapi.io",
+      "setting": "ANTHROPIC_BASE_URL",
+      "auth": "ANTHROPIC_AUTH_TOKEN",
+      "protocol": "Messages",
+      "note": "Native Messages client. Astra requires a compatible Messages-to-Responses adapter unless your gateway confirms this model on /v1/messages."
+    },
+    "Codex CLI": {
+      "base_url": "https://api.beatapi.io/v1",
+      "setting": "model_providers.beatapi.base_url",
+      "auth": "env_key = BEATAPI_API_KEY",
+      "protocol": "Responses",
+      "note": "Select model_provider = beatapi and wire_api = responses in config.toml."
+    },
+    "Cursor": {
+      "base_url": "https://api.beatapi.io/v1",
+      "setting": "Override OpenAI Base URL",
+      "auth": "OpenAI API Key field",
+      "protocol": "Chat Completions",
+      "note": "Add the custom model in Models and select it in a BYOK-compatible chat."
+    },
+    "OpenCode": {
+      "base_url": "https://api.beatapi.io/v1",
+      "setting": "providers.beatapi.settings.baseURL",
+      "auth": "BEATAPI_API_KEY",
+      "protocol": "Responses",
+      "note": "Set providers.beatapi.package to the Responses adapter, set providers.beatapi.env to [\"BEATAPI_API_KEY\"], and select beatapi/gpt-6.3-astra.",
+      "package": "@opencode/ai/providers/openai-compatible/responses",
+      "model": "beatapi/gpt-6.3-astra"
+    }
+  }
+}

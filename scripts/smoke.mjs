@@ -1,0 +1,38 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {root,json} from './catalog.mjs';
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),'astra-ingest-')), target=path.join(temp,'repo');
+try {
+  fs.cpSync(root,target,{recursive:true,filter:p=>path.basename(p)!=='.git'});
+  const run=(name,...args)=>execFileSync(process.execPath,[path.join(target,'scripts',name+'.mjs'),...args],{encoding:'utf8',stdio:['ignore','pipe','pipe'],env:{...process.env,ASTRA_SMOKE:'1'}});
+  const inbox=path.join(target,'fixtures/smoke-inbox'), cases=path.join(target,'data/cases.json');
+  fs.writeFileSync(cases,'[]\n'); fs.writeFileSync(path.join(target,'.isolated-smoke-run'),'');
+  assert.equal(JSON.parse(run('ingest-inbox',inbox)).duplicates,1);
+  const first=fs.readFileSync(cases,'utf8'), expected=json('fixtures/smoke-cases.json');
+  const rows=JSON.parse(first);
+  assert.equal(rows.length,expected.length);
+  for(const e of expected) for (const [k,v] of Object.entries(e)) assert.deepEqual(rows.find(r=>r.slug===e.slug)[k],v);
+  assert.equal(JSON.parse(run('ingest-inbox',inbox)).added,0);
+  assert.equal(first,fs.readFileSync(cases,'utf8'));
+  console.log(run('build').trim(),run('validate').trim());
+  const detailPath=path.join(target,'prompts',expected[0].slug+'.md');
+  const cleanDetail=fs.readFileSync(detailPath,'utf8');
+  fs.writeFileSync(detailPath,cleanDetail+'\n中文测试点评\n');
+  assert.throws(()=>run('validate'),/Chinese commentary outside the original text/);
+  fs.writeFileSync(detailPath,cleanDetail);
+  fs.writeFileSync(cases,JSON.stringify(rows.map((r,i)=>i===0?{...r,notes:''}:r)));
+  assert.throws(()=>run('validate'),/Missing English notes/);
+  fs.writeFileSync(cases,first);
+  fs.writeFileSync(path.join(inbox,'05.json'),JSON.stringify({...expected[0],prompt_text:'Conflict'}));
+  assert.throws(()=>run('ingest-inbox',inbox),/Conflicting versions/);
+  assert.equal(first,fs.readFileSync(cases,'utf8'));
+  fs.rmSync(path.join(inbox,'05.json'));
+  fs.writeFileSync(path.join(inbox,'06.json'),JSON.stringify(json('data/blueprints.json')[0]));
+  assert.equal(JSON.parse(run('ingest-inbox',inbox)).added,0);
+  fs.writeFileSync(path.join(target,'data/prompts.csv'),fs.readFileSync(path.join(target,'data/prompts.csv'),'utf8').replace('Offline smoke json','Modified CSV title'));
+  assert.throws(()=>run('validate'));
+  console.log('PASS: JSON, JSONL, CSV, Markdown, verbatim multiline text, duplicate, replay, conflicting record and isolated cleanup.');
+} finally {fs.rmSync(temp,{recursive:true,force:true});}
