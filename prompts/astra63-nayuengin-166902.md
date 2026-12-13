@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 3,271 views · 37 likes · 1 reposts · 11 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-5d3dba60c95f.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-5d3dba60c95f.webp" alt="Single-file HTML cinematic sequence built from an explicit single-HTML prompt preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-20ee2f41d033.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-20ee2f41d033.webp" alt="Single-file HTML cinematic sequence built from an explicit single-HTML prompt preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131482160016293888/vid/avc1/1280x720/Y8teHuKNVgGNTxAd.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

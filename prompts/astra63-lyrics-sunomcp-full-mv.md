@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 91,082 views · 816 likes · 102 reposts · 478 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-fd34e7720a03.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-fd34e7720a03.webp" alt="One-shot autonomous lyrics, SunoMCP song selection, and full music video cut preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-e5212c665df1.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-e5212c665df1.webp" alt="One-shot autonomous lyrics, SunoMCP song selection, and full music video cut preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131495228163162112/vid/avc1/1920x1080/0JxBwgnwTb31GBSj.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

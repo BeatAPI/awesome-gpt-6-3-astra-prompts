@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 67,960 views · 672 likes · 30 reposts · 97 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-25ae3ce2b32c.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-25ae3ce2b32c.webp" alt="Official Codex &amp; API Persistent Mode deadline walkthrough (OpenAI Developers) preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-0bb90566734f.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-0bb90566734f.webp" alt="Official Codex &amp; API Persistent Mode deadline walkthrough (OpenAI Developers) preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16">Watch the source-hosted MP4 video</a>
 

@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 2,556,957 views · 3,972 likes · 560 reposts · 2,503 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-184c7a2d55f9.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-184c7a2d55f9.webp" alt="Code-generated anime illustration with human-order hand-drawn timelapse preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-6aa3e7fd72d7.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-6aa3e7fd72d7.webp" alt="Code-generated anime illustration with human-order hand-drawn timelapse preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131508607036583936/vid/avc1/1024x1536/dSHAHtsD7PdWi_EY.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

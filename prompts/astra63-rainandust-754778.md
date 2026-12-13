@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 2,097 views · 16 likes · 0 reposts · 5 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-eb1229a016b3.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-eb1229a016b3.webp" alt="15-minute procedural hand-painted timelapse of &quot;A Thousand Li of Rivers and Mountains&quot; preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-d9a043da79b6.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-d9a043da79b6.webp" alt="15-minute procedural hand-painted timelapse of &quot;A Thousand Li of Rivers and Mountains&quot; preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131604397595774976/vid/avc1/1920x1080/pVvKC91rXV5uyY3f.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 64,993 views · 817 likes · 104 reposts · 449 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-69c5f8e11b97.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-69c5f8e11b97.webp" alt="Physically modeled grand piano audio and piano-roll performance of Fantaisie-Impromptu preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-3c2e265848e7.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-3c2e265848e7.webp" alt="Physically modeled grand piano audio and piano-roll performance of Fantaisie-Impromptu preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131537601308065792/vid/avc1/1920x1080/4bczd7EY1WDl0V6R.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

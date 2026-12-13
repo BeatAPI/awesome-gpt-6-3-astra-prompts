@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 2,102 views · 44 likes · 3 reposts · 12 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-bd8bf5c5ce35.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-bd8bf5c5ce35.webp" alt="Blender MCP retro jukebox animation with autonomously synced mechanical SFX preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-e08844731fde.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-e08844731fde.webp" alt="Blender MCP retro jukebox animation with autonomously synced mechanical SFX preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131535882754928641/vid/avc1/1280x720/rse5n5I3uYu_b2Jk.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

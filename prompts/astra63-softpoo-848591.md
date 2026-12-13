@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 9,560 views · 46 likes · 4 reposts · 17 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-b8c625e27588.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-b8c625e27588.webp" alt="Procedural 3D WebGL visual experiment built in one session preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-31f045e3583e.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-31f045e3583e.webp" alt="Procedural 3D WebGL visual experiment built in one session preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131601674339041280/vid/avc1/1920x1080/0QxEACzH-p4MXfkt.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

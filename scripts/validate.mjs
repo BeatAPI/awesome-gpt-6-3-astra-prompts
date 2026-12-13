@@ -2,12 +2,22 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { root, repo, cats, all, fields, read, json, link, galleryLink, validateRows, html, fence, contract } from './catalog.mjs';
+import { root, repo, cats, all, fields, read, json, link, galleryLink, validateRows, fence, contract, smoke } from './catalog.mjs';
 
 const rows = all();
 validateRows(rows);
-assert(json('data/cases.json').every((r) => r.prompt_status !== 'blueprint'));
+const cases = json('data/cases.json');
+assert(cases.every((r) => r.prompt_status !== 'blueprint'));
 assert(json('data/blueprints.json').every((r) => r.prompt_status === 'blueprint'));
+// Enforce 100% permanent R2 WebP previews on real community cases (zero placeholder cards)
+if (!smoke) {
+  for (const r of cases) {
+    assert(
+      r.media_preview && r.media_preview.startsWith('https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/'),
+      'Missing permanent R2 WebP preview for community case: ' + r.slug,
+    );
+  }
+}
 assert.deepEqual(read('data/prompts.jsonl').trimEnd().split('\n').map((s) => JSON.parse(s)), rows);
 
 const checker = 'import sys,csv,json; f=open(sys.argv[1],newline="",encoding="utf-8"); d=csv.DictReader(f,strict=True); print(json.dumps([d.fieldnames,list(d)]))';
@@ -39,9 +49,12 @@ for (const file of files) {
     assert(body.includes('<a href="' + galleryLink() + '"><img src="./assets/readme-hero.webp"'), 'Hero link mismatch in ' + file);
     assert(body.includes(link()), 'Missing API CTA link in ' + file);
     assert(body.includes('id="visual-wall"'), 'Missing visual-wall anchor in ' + file);
-    const faq = body.split('## FAQ')[1]?.split('\n## ')[0] ?? '';
+    // Ensure gallery-first layout: visual-wall appears before any <details> pricing/FAQ block
+    const wallIdx = body.indexOf('id="visual-wall"');
+    const detailsIdx = body.indexOf('<details>');
+    assert(wallIdx > 0 && detailsIdx > wallIdx, 'Gallery must precede optional details blocks in ' + file);
     for (const label of ['verbatim', 'creator-stated', 'source-stated', 'blueprint']) {
-      assert(faq.includes(label), 'Missing FAQ label ' + label + ' in ' + file);
+      assert(body.includes(label), 'Missing evidence label ' + label + ' in ' + file);
     }
     assert(body.includes(contract.clients.OpenCode.setting) && body.includes(contract.clients.OpenCode.package), 'OpenCode configuration missing in ' + file);
     for (const r of rows) assert(body.includes('./prompts/' + r.slug + '.md'), 'Missing detail link ' + r.slug + ' in ' + file);
@@ -72,4 +85,4 @@ for (const name of ['readme-hero', ...Object.keys(cats)]) {
   assert.equal(buf.toString('ascii', 8, 12), 'WEBP');
 }
 
-console.log(`Validated ${rows.length} rows field by field in CSV and JSONL, ${files.length} documents, local targets, attribution, hero/API UTMs and 20 topics.`);
+console.log(`Validated ${rows.length} rows field by field in CSV and JSONL, ${files.length} documents, 100% R2 WebP previews, gallery-first layout, hero/API UTMs and 20 topics.`);

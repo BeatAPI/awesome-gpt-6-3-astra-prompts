@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 158,571 views · 2,647 likes · 100 reposts · 867 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-6576190f4bce.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-6576190f4bce.webp" alt="3-day iterative 4K cinematic 3D world showcase preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-663c180bdba9.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-663c180bdba9.webp" alt="3-day iterative 4K cinematic 3D world showcase preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131476299008917504/vid/avc1/3840x2160/LpeiRkoONa7Y3p7D.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

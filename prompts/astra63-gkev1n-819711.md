@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 3,497 views · 14 likes · 0 reposts · 1 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-aad319dd71c2.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-aad319dd71c2.webp" alt="High-detail 3D &quot;pelican riding a bicycle&quot; WebGL showcase preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-98cd96f28d06.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-98cd96f28d06.webp" alt="High-detail 3D &quot;pelican riding a bicycle&quot; WebGL showcase preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131501431635267584/vid/avc1/640x360/YIvszpigVxI2wfWl.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

@@ -10,6 +10,8 @@ Source date: 2026-12-11
 
 Observed engagement: Featured r/aigamedev Demo | Project | Workflow post
 
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-megaman-1987-100k-loc-game-554ab112f800.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-megaman-1987-100k-loc-game-554ab112f800.webp" alt="Turning the 1987 Mega Man box art into a playable browser game preview" width="640"></a>
+
 <a href="https://stobro.github.io/promptbattles-arena/2026-12-11-the-game-the-box-promised-1987-2/a.html">Open the interactive demo / project page</a>
 
 <a href="https://youtu.be/YKcLk_Ly9E4">Watch the source-hosted MP4 video</a>

@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 100,559 views · 1,459 likes · 91 reposts · 695 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-1f1a3478a0c9.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-1f1a3478a0c9.webp" alt="Single-prompt procedural Dubstep track and audio visualizer from code preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-2f066cac502a.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-2f066cac502a.webp" alt="Single-prompt procedural Dubstep track and audio visualizer from code preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

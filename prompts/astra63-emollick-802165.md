@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 55,623 views · 878 likes · 43 reposts · 264 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-b9f8328b17dd.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-b9f8328b17dd.webp" alt="Early steerability evaluation and interactive browser prototype preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-58a111f306c0.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-58a111f306c0.webp" alt="Early steerability evaluation and interactive browser prototype preview" width="640"></a>
 
 <a href="https://mossmere.netlify.app/">Open the interactive demo / project page</a>
 

@@ -10,7 +10,7 @@ Source date: 2026-12-12
 
 Observed engagement: 5,443 views · 118 likes · 5 reposts · 74 bookmarks (verified 2026-12-12)
 
-<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-43a202546988.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-43a202546988.webp" alt="Visual UI design comparison: GPT-6.3 Astra vs Claude Opus 5.5 preview" width="640"></a>
+<a href="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-f1db6d70ae8c.webp"><img src="https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-f1db6d70ae8c.webp" alt="Visual UI design comparison: GPT-6.3 Astra vs Claude Opus 5.5 preview" width="640"></a>
 
 <a href="https://video.twimg.com/amplify_video/2131587368947982336/vid/avc1/1920x1080/64oIaMOFIzeRVMVQ.mp4?tag=29">Watch the source-hosted MP4 video</a>
 

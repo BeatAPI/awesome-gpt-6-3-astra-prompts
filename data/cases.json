@@ -47,7 +47,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sutro-baths-blender-7e3e6d73d6e3.webp",
         "cdn_webp_sha256": "7e3e6d73d6e30241938f08c29b17a2d35db24d6551cdc2f108cdaad1b15fcc1e"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sutro-baths-blender-7e3e6d73d6e3.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-sutro-baths-blender-7e3e6d73d6e3.webp",
+        "sha256": "7e3e6d73d6e30241938f08c29b17a2d35db24d6551cdc2f108cdaad1b15fcc1e",
+        "bytes": 142786,
+        "width": 1200,
+        "height": 660,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -96,7 +105,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-crystal-palace-blender-ce606376ec37.webp",
         "cdn_webp_sha256": "ce606376ec3748965e08540ce38048ff4360e147301ecacd5e24c2ebc6ee0f57"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-crystal-palace-blender-ce606376ec37.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-crystal-palace-blender-ce606376ec37.webp",
+        "sha256": "ce606376ec3748965e08540ce38048ff4360e147301ecacd5e24c2ebc6ee0f57",
+        "bytes": 99194,
+        "width": 1200,
+        "height": 503,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -149,7 +167,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-qingming-scroll-blender-406960b30763.webp",
         "cdn_webp_sha256": "406960b30763c2351821908a0e4d7c744a18c209268839b132fb58fa6da968b2"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-qingming-scroll-blender-406960b30763.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-qingming-scroll-blender-406960b30763.webp",
+        "sha256": "406960b30763c2351821908a0e4d7c744a18c209268839b132fb58fa6da968b2",
+        "bytes": 68174,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -200,7 +227,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-wandering-earth-elevator-blender-f48cf718a56c.webp",
         "cdn_webp_sha256": "f48cf718a56cf2af9f90652ce3ef0765145d6ca3d5317eaeb10ef433c5d863ae"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-wandering-earth-elevator-blender-f48cf718a56c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-wandering-earth-elevator-blender-f48cf718a56c.webp",
+        "sha256": "f48cf718a56cf2af9f90652ce3ef0765145d6ca3d5317eaeb10ef433c5d863ae",
+        "bytes": 92824,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -249,7 +285,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-paris-metro-1to1-webgl-23804ef9e5be.webp",
         "cdn_webp_sha256": "23804ef9e5bedf82ae37d5a261146ca7d47b1b98c9db839a084e32e2689e0d4d"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-paris-metro-1to1-webgl-23804ef9e5be.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-paris-metro-1to1-webgl-23804ef9e5be.webp",
+        "sha256": "23804ef9e5bedf82ae37d5a261146ca7d47b1b98c9db839a084e32e2689e0d4d",
+        "bytes": 47046,
+        "width": 1200,
+        "height": 563,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -293,188 +338,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-custom-gpu-renderer-forest-pov-3d9b30e1e91b.webp",
         "cdn_webp_sha256": "3d9b30e1e91b31774d0b76ae02e5bfd995b74b706a55afdb84b469bdaa4699eb"
       },
-      "prompt_fidelity": "exact"
-    }
-  },
-  {
-    "slug": "astra63-linea-gt-24h-racing-game",
-    "title": "Linea GT: eight cars and eight tracks in a 24-hour run",
-    "title_zh": "Linea GT：单条 Prompt + 24 小时 Persistent Mode 做出完整 3D 赛车游戏（8 车 8 赛道 32 生涯赛）",
-    "category": "blender-3d-cinematic",
-    "creator_handle": "@skirano",
-    "source_url": "https://x.com/skirano/status/2131468244158726622",
-    "prompt_text": "[Creator-stated summary — exact prompt not published] Built in one prompt with Persistent Mode over 24 hours: 'Linea GT', a full 3D racing game featuring 8 cars, 8 circuits (mountain roads, coastal highways, desert canyons, snowy landscapes, city streets, high-speed oval), rain on windshield, live mirrors, and 32 career events across 8 racing series with championship progression, prize money, and collectible cars. (Same thread also showcases a realistic stormy-sea boat game built from scratch and code-only explorable film-camera 3D scenes.)",
-    "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-linea-gt-24h-racing-game-98a78bf73d38.webp",
-    "notes": "The creator describes a 24-hour run that produced eight cars, eight tracks and a career mode. The post also describes reflections in the mirrors and rain on the windshield.",
-    "notes_zh": "24 小时持久模式最具冲击力的游戏级交付：单条 Prompt 跑出带挡风玻璃雨滴、真实后视镜和 32 场生涯锦标赛的现代 3D 赛车游戏，被作者称为“GPT-7 级别”。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": true,
-    "source_date": "2026-12-11",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "17274a5c1cd1c1e8d0e1e9533f899c175790a6d1b52750e3c17f916cabf5bfb3",
-    "source_platform": "x",
-    "author_name": "Pietro Schirano",
-    "interactive_demo_url": "",
-    "direct_video_url": "",
-    "media_type": "video",
-    "source_metadata": {
-      "category": "3d-webgl",
-      "engines": [
-        "WebGL / 3D Engine",
-        "Codex Persistent Mode (24h)"
-      ],
-      "secondary_urls": [
-        "https://x.com/skirano/status/2131468246654054596",
-        "https://x.com/skirano/status/2131468252610195530",
-        "https://x.com/skirano/status/2131528006225084892"
-      ],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131467595647754240/img/yaUj5mSwoS3tPvSs?format=jpg&name=medium",
-        "direct_video_url": null,
-        "interactive_demo_url": null,
-        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
-        "duration_or_runtime": "24h Persistent Mode run",
-        "engagement": "392.6K views · 5.2K likes · 379 reposts · 1.6K bookmarks (as of 2026-12-12)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-linea-gt-24h-racing-game-98a78bf73d38.webp",
-        "cdn_webp_sha256": "98a78bf73d3852a652769806b11292eeb1de8b745976fb0974c145cc0717cb9b"
-      },
-      "prompt_fidelity": "creator-stated"
-    }
-  },
-  {
-    "slug": "astra63-aftershock-oneshot-destruction",
-    "title": "Aftershock: a multiplayer browser game with destructible buildings",
-    "title_zh": "Aftershock：单次提示（One-Shot）生成 3D 城市物理破坏多人浏览器游戏",
-    "category": "blender-3d-cinematic",
-    "creator_handle": "@mattshumer_",
-    "source_url": "https://x.com/mattshumer_/status/2131474253505573013",
-    "prompt_text": "[Source-stated — exact prompt shown in review video, not posted as text] GPT-6.3 Astra one-shotted a playable browser-based 3D city destruction game ('Aftershock') hosted on Spawn, quickly reaching 300+ concurrent players growing at 50/min after launch.",
-    "prompt_status": "source-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-aftershock-oneshot-destruction-798e070bfcfd.webp",
-    "notes": "The linked game lets players collapse buildings in a shared scene. The source attributes the build to a single prompt but does not publish its wording.",
-    "notes_zh": "发布首日破百万播放的病毒式爆款：One-Shot 跑出的 3D 建筑物理坍塌游戏直接扛住 300+ 人同时在线试玩，验证了 6.3 的可玩度与视觉爽感。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": true,
-    "source_date": "2026-12-11",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "source-stated",
-    "prompt_sha256": "d477b1b37665f7d409f2eac9b409a7ee1db0504f189dcdc52bc50d5c8ef2707d",
-    "source_platform": "x",
-    "author_name": "Matt Shumer",
-    "interactive_demo_url": "https://www.spawn.co/@mattshumer/aftershock",
-    "direct_video_url": "",
-    "media_type": "interactive",
-    "source_metadata": {
-      "category": "3d-webgl",
-      "engines": [
-        "Three.js / WebGL",
-        "Real-time Physics"
-      ],
-      "secondary_urls": [
-        "https://www.spawn.co/@mattshumer/aftershock",
-        "https://x.com/mattshumer_/status/2131479557786214437"
-      ],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/media/HZSJT9UWwAAbiih?format=jpg&name=large",
-        "direct_video_url": null,
-        "interactive_demo_url": "https://www.spawn.co/@mattshumer/aftershock",
-        "download_status": "live-playable-url-plus-x-video",
-        "duration_or_runtime": "One-shot generation",
-        "engagement": "1.1M views · 8.3K likes · 755 reposts · 4.1K bookmarks (as of 2026-12-12)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-aftershock-oneshot-destruction-798e070bfcfd.webp",
-        "cdn_webp_sha256": "798e070bfcfd67849a0a5a18f6a4dd78ba81b60cb248c65a5bac8cdd640e75f8"
-      },
-      "prompt_fidelity": "source-stated"
-    }
-  },
-  {
-    "slug": "astra63-slopwater-underwater-3d-game",
-    "title": "Slopwater: exploring a deep-sea world in the browser",
-    "title_zh": "Slopwater：Subnautica + Outer Wilds 风格 3D 深海探索浏览器游戏",
-    "category": "blender-3d-cinematic",
-    "creator_handle": "@theo",
-    "source_url": "https://x.com/theo/status/2131472985521607127",
-    "prompt_text": "[Source-stated — exact prompt not posted] Because standard web 3D benchmarks ('Fishslop') were too easy for GPT-6.3 Astra, Theo pushed it to build 'Slopwater', a full browser-playable 3D underwater exploration game inspired by Subnautica, Outer Wilds, and Journey (playable at games.tslop.org).",
-    "prompt_status": "source-stated",
-    "media_preview": "",
-    "notes": "The source links to a playable underwater exploration game and names its influences. The original build prompt was not published.",
-    "notes_zh": "前一天还痛骂 GPT-6.2 的头部硬核技术博主 Theo 彻底倒戈，用 6.3 做出连自己都沉迷玩了数小时的 3D 深海探索游戏。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": true,
-    "source_date": "2026-12-11",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "source-stated",
-    "prompt_sha256": "36a0532d93b06af166d3b57ae50298e5fc78a35859d7771c5bf9aa208032c7c7",
-    "source_platform": "x",
-    "author_name": "Theo - t3.gg",
-    "interactive_demo_url": "https://games.tslop.org",
-    "direct_video_url": "",
-    "media_type": "interactive",
-    "source_metadata": {
-      "category": "3d-webgl",
-      "engines": [
-        "Three.js / WebGL",
-        "Browser 3D Game"
-      ],
-      "secondary_urls": [
-        "https://x.com/theo/status/2131469859150270801"
-      ],
-      "media_details": {
-        "preview_thumbnail_url": null,
-        "direct_video_url": null,
-        "interactive_demo_url": "https://games.tslop.org",
-        "download_status": "live-playable-url-plus-x-video",
-        "duration_or_runtime": "Early access build",
-        "engagement": "376.8K views (as of 2026-12-12)"
-      },
-      "prompt_fidelity": "source-stated"
-    }
-  },
-  {
-    "slug": "astra63-gta-35-blender-models-threejs",
-    "title": "Building an open-world Three.js game with 35 Blender models",
-    "title_zh": "GTA 风格 3D 开放世界浏览器游戏（Python 驱动 Blender 从零建 35 个 3D 模型 + Three.js）",
-    "category": "blender-3d-cinematic",
-    "creator_handle": "@kimmonismus",
-    "source_url": "https://x.com/kimmonismus/status/2131522912675156443",
-    "prompt_text": "[Creator-stated — exact prompt not published] One initial prompt and one follow-up to GPT-6.3 Astra: build a GTA-style 3D game running in Three.js, where all 35 3D models (vehicles, buildings, props) are procedurally generated from scratch in Blender using Python.",
-    "prompt_status": "creator-stated",
-    "media_preview": "",
-    "notes": "The source describes using Python to create 35 assets in Blender and importing them into a Three.js game after an initial instruction and a follow-up.",
-    "notes_zh": "打通「Blender Python 批量造 35 个独立 3D 资产 → 自动导入 Three.js 跑开放世界玩法」全链路，仅用 1 句主提示 + 1 句追问。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": true,
-    "source_date": "2026-12-11",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "43d80e69e78c3fb51181907c0eed1bc6c62d4e12e091a4b1e521d8d84bb3daa5",
-    "source_platform": "x",
-    "author_name": "Chubby♨️",
-    "interactive_demo_url": "",
-    "direct_video_url": "",
-    "media_type": "video",
-    "source_metadata": {
-      "category": "3d-blender",
-      "engines": [
-        "Blender (bpy)",
-        "Three.js"
-      ],
-      "secondary_urls": [],
-      "media_details": {
-        "preview_thumbnail_url": null,
-        "direct_video_url": null,
-        "interactive_demo_url": null,
-        "download_status": "x-video-requires-yt-dlp-or-twitterapi",
-        "duration_or_runtime": "1 prompt + 1 follow-up",
-        "engagement": "84.1K views (as of 2026-12-12)"
-      },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-custom-gpu-renderer-forest-pov-3d9b30e1e91b.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-custom-gpu-renderer-forest-pov-3d9b30e1e91b.webp",
+        "sha256": "3d9b30e1e91b31774d0b76ae02e5bfd995b74b706a55afdb84b469bdaa4699eb",
+        "bytes": 62322,
+        "width": 1200,
+        "height": 503,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -521,7 +394,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-foundry-shift-6v6-shooter-a2064231e2a9.webp",
         "cdn_webp_sha256": "a2064231e2a9fac12c4608b26770e1dad7b19e00b9a427ba14c9a6bc42d8f049"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-foundry-shift-6v6-shooter-a2064231e2a9.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-foundry-shift-6v6-shooter-a2064231e2a9.webp",
+        "sha256": "a2064231e2a9fac12c4608b26770e1dad7b19e00b9a427ba14c9a6bc42d8f049",
+        "bytes": 78896,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -567,7 +449,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rubiks-cube-shatter-blender-c494a856a5bd.webp",
         "cdn_webp_sha256": "c494a856a5bde9aa80a9ad739fe894d30608210e4c8a277d55d645161c1bd841"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rubiks-cube-shatter-blender-c494a856a5bd.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-rubiks-cube-shatter-blender-c494a856a5bd.webp",
+        "sha256": "c494a856a5bde9aa80a9ad739fe894d30608210e4c8a277d55d645161c1bd841",
+        "bytes": 35994,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -614,7 +505,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-robotic-hand-blender-bench-f581a9107afc.webp",
         "cdn_webp_sha256": "f581a9107afc7bf4087680a65f1474c6f2322cc53ef250bc2f0fcf1def1b45fb"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-robotic-hand-blender-bench-f581a9107afc.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-robotic-hand-blender-bench-f581a9107afc.webp",
+        "sha256": "f581a9107afc7bf4087680a65f1474c6f2322cc53ef250bc2f0fcf1def1b45fb",
+        "bytes": 66238,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -662,7 +562,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fal-mcp-blender-character-rigging-e209207c0bb7.webp",
         "cdn_webp_sha256": "e209207c0bb751256072f6edbfd91ebe5c51fb67d5a26c228a122f50b5788f89"
       },
-      "prompt_fidelity": "source-stated"
+      "prompt_fidelity": "source-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fal-mcp-blender-character-rigging-e209207c0bb7.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-fal-mcp-blender-character-rigging-e209207c0bb7.webp",
+        "sha256": "e209207c0bb751256072f6edbfd91ebe5c51fb67d5a26c228a122f50b5788f89",
+        "bytes": 16258,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -714,7 +623,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ohmyunicorn-tinyworld-threejs-1024f6129061.webp",
         "cdn_webp_sha256": "1024f61290617f7ee1fb4f81992868bd58409b6ad94922e789d0b0913a317c2f"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ohmyunicorn-tinyworld-threejs-1024f6129061.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-ohmyunicorn-tinyworld-threejs-1024f6129061.webp",
+        "sha256": "1024f61290617f7ee1fb4f81992868bd58409b6ad94922e789d0b0913a317c2f",
+        "bytes": 79078,
+        "width": 1200,
+        "height": 630,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -761,7 +679,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ohmyunicorn-warship-blender-39f1c8b15cb0.webp",
         "cdn_webp_sha256": "39f1c8b15cb094a065f3d6a2da23d14759b8791f10ee4c40a4b0b915b1f83d53"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ohmyunicorn-warship-blender-39f1c8b15cb0.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-ohmyunicorn-warship-blender-39f1c8b15cb0.webp",
+        "sha256": "39f1c8b15cb094a065f3d6a2da23d14759b8791f10ee4c40a4b0b915b1f83d53",
+        "bytes": 121848,
+        "width": 1200,
+        "height": 800,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -808,7 +735,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-drone-flight-3d-tiktok-reconstruct-0d4c25048aab.webp",
         "cdn_webp_sha256": "0d4c25048aabed5c1c64637a384bc0a2cda08e741eb407837d2fd28eca253587"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-drone-flight-3d-tiktok-reconstruct-0d4c25048aab.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-drone-flight-3d-tiktok-reconstruct-0d4c25048aab.webp",
+        "sha256": "0d4c25048aabed5c1c64637a384bc0a2cda08e741eb407837d2fd28eca253587",
+        "bytes": 72874,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -859,51 +795,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-launch-film-persistent-11d74a454b63.webp",
         "cdn_webp_sha256": "11d74a454b63decd42cb29e8c912c1a506ee0d4063a7875ffd800b9dcddeeff2"
       },
-      "prompt_fidelity": "exact"
-    }
-  },
-  {
-    "slug": "astra63-instructor-24h-rewrite",
-    "title": "Rewriting the Instructor library in a 24-hour session",
-    "title_zh": "24 小时 Persistent Mode 重写开源库 Instructor v2.0.0（代码减半、提速 100×）",
-    "category": "persistent-mode",
-    "creator_handle": "@jxnlco",
-    "source_url": "https://x.com/jxnlco/status/2131467510889447474",
-    "prompt_text": "[Creator-stated — exact prompt not published] Ran GPT-6.3 Astra in 24-hour Persistent Mode asking for Instructor v2.0.0 to be 100× faster with half the codebase. The Python SDK shrank from 31,378 lines to 15,683 lines; when steered mid-rewrite to investigate recurring cross-provider bugs, Codex inspected historical PRs and resumed the rewrite autonomously.",
-    "prompt_status": "creator-stated",
-    "media_preview": "",
-    "notes": "The maintainer describes using a 24-hour session to refactor the Instructor library, with mid-run direction to revisit the project’s pull-request history.",
-    "notes_zh": "真实知名开源作者实测：24 小时持久运行不是盲目堆代码，而是把 3.1 万行 SDK 减半重构并支持中途随时插话转向查历史 PR。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": false,
-    "source_date": "2026-12-11",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "33c0dbb44728bb7238906929571c6134ee092125abaaaa64539343ca8e3b6935",
-    "source_platform": "x",
-    "author_name": "Jason Liu",
-    "interactive_demo_url": "",
-    "direct_video_url": "",
-    "media_type": "image",
-    "source_metadata": {
-      "category": "persistent-mode",
-      "engines": [
-        "Codex Persistent Mode (24h)",
-        "Python SDK Refactoring"
-      ],
-      "secondary_urls": [
-        "https://x.com/jxnlco/status/2131467472536781021"
-      ],
-      "media_details": {
-        "preview_thumbnail_url": null,
-        "direct_video_url": null,
-        "interactive_demo_url": null,
-        "download_status": "text-post-screenshot-recommended",
-        "duration_or_runtime": "24h Persistent Mode run · 31,378 → 15,683 Python LOC",
-        "engagement": "30K views (thread) · 361 likes (as of 2026-12-12)"
-      },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-launch-film-persistent-11d74a454b63.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-official-launch-film-persistent-11d74a454b63.webp",
+        "sha256": "11d74a454b63decd42cb29e8c912c1a506ee0d4063a7875ffd800b9dcddeeff2",
+        "bytes": 41334,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -949,7 +850,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-persistent-math-kernelgen-823db69efb8f.webp",
         "cdn_webp_sha256": "823db69efb8fea7b5e6b99621047df7909713cdf1440c4682c0ed68c6a8ffdc2"
       },
-      "prompt_fidelity": "source-stated"
+      "prompt_fidelity": "source-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-persistent-math-kernelgen-823db69efb8f.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-official-persistent-math-kernelgen-823db69efb8f.webp",
+        "sha256": "823db69efb8fea7b5e6b99621047df7909713cdf1440c4682c0ed68c6a8ffdc2",
+        "bytes": 81876,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -994,7 +904,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-messi-goal-tactical-explainer-57c59fb22df2.webp",
         "cdn_webp_sha256": "57c59fb22df261d5c5b3294c8f6198d0fffcff7ca9c3d6dc218caadd35a7fbba"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-messi-goal-tactical-explainer-57c59fb22df2.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-messi-goal-tactical-explainer-57c59fb22df2.webp",
+        "sha256": "57c59fb22df261d5c5b3294c8f6198d0fffcff7ca9c3d6dc218caadd35a7fbba",
+        "bytes": 60098,
+        "width": 1200,
+        "height": 600,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1040,7 +959,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-tennis-3d-trajectory-f608d735d273.webp",
         "cdn_webp_sha256": "f608d735d273fa1522ec546e28cb01a85a0d84f77bfd8e71a8c69960aa39ef91"
       },
-      "prompt_fidelity": "source-stated"
+      "prompt_fidelity": "source-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-tennis-3d-trajectory-f608d735d273.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-official-tennis-3d-trajectory-f608d735d273.webp",
+        "sha256": "f608d735d273fa1522ec546e28cb01a85a0d84f77bfd8e71a8c69960aa39ef91",
+        "bytes": 39310,
+        "width": 810,
+        "height": 720,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1086,7 +1014,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-faure-piano-mp3-lilypond-4bb7061778a3.webp",
         "cdn_webp_sha256": "4bb7061778a32bc267ae492355d5a40b3a618da3f0e25b9f3df8324832962ab6"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-faure-piano-mp3-lilypond-4bb7061778a3.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-faure-piano-mp3-lilypond-4bb7061778a3.webp",
+        "sha256": "4bb7061778a32bc267ae492355d5a40b3a618da3f0e25b9f3df8324832962ab6",
+        "bytes": 91138,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1132,7 +1069,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-quartet-polyphonic-score-separation-8409490b9e79.webp",
         "cdn_webp_sha256": "8409490b9e79a01731f71dd36cf087771336b5c7e932633eca08e6a8c9bc01c0"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-quartet-polyphonic-score-separation-8409490b9e79.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-quartet-polyphonic-score-separation-8409490b9e79.webp",
+        "sha256": "8409490b9e79a01731f71dd36cf087771336b5c7e932633eca08e6a8c9bc01c0",
+        "bytes": 67710,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1176,7 +1122,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sumo-match-auto-commentary-50fa61739f0a.webp",
         "cdn_webp_sha256": "50fa61739f0a4a7154138f3bb1628d346b5ca4bf16dee464db709d801d67b1ff"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sumo-match-auto-commentary-50fa61739f0a.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-sumo-match-auto-commentary-50fa61739f0a.webp",
+        "sha256": "50fa61739f0a4a7154138f3bb1628d346b5ca4bf16dee464db709d801d67b1ff",
+        "bytes": 79306,
+        "width": 1200,
+        "height": 937,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1188,7 +1143,7 @@
     "source_url": "https://www.reddit.com/r/aigamedev/comments/1yiovsy/gpt63_astra_is_out_i_used_it_to_bring_the/",
     "prompt_text": "[Creator-stated — exact prompt not published] Showed GPT-6.3 Astra only the infamous 1987 North American Mega Man box art featuring a crouching middle-aged man in yellow-and-blue armor, and asked for 'the game the box promised'. Astra named him Vern Hollis, invented his backstory as a municipal pressure engineer with bad knees, and wrote ~100,000 lines of code (far exceeding its initial 13,800-line plan) to ship a playable browser game.",
     "prompt_status": "creator-stated",
-    "media_preview": "",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-megaman-1987-100k-loc-game-554ab112f800.webp",
     "notes": "The creator used the 1987 US Mega Man box art as a visual starting point. The record links both the browser game and a video of the result.",
     "notes_zh": "把“单图脑补完整世界观 + 十万行级可运行代码工程”结合到极致，自带 GitHub Pages 在线试玩和 YouTube 完整实录。",
     "duration": "",
@@ -1221,7 +1176,16 @@
         "duration_or_runtime": "~100,000 LOC generated from single cover image",
         "engagement": "Featured r/aigamedev Demo | Project | Workflow post"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-megaman-1987-100k-loc-game-554ab112f800.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-megaman-1987-100k-loc-game-554ab112f800.webp",
+        "sha256": "554ab112f80070b8ef8099f8d7e7eb4e68ef703732b814086481d4e1e5ccde70",
+        "bytes": 144660,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "youtube-maxresdefault"
+      }
     }
   },
   {
@@ -1267,7 +1231,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-pocket-arcade-pcb-ui-b110a1664092.webp",
         "cdn_webp_sha256": "b110a1664092b583ada881f5367ee3fa9e079dff04482d3007ad0e5130e0cefe"
       },
-      "prompt_fidelity": "source-stated"
+      "prompt_fidelity": "source-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-official-pocket-arcade-pcb-ui-b110a1664092.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-official-pocket-arcade-pcb-ui-b110a1664092.webp",
+        "sha256": "b110a1664092b583ada881f5367ee3fa9e079dff04482d3007ad0e5130e0cefe",
+        "bytes": 36586,
+        "width": 1200,
+        "height": 630,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1318,100 +1291,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kicad10-6h-hardware-pcb-e12c42ab088b.webp",
         "cdn_webp_sha256": "e12c42ab088b2d44fe666e42b0e256c513b15e44d8408c3ebae45219f0effd8d"
       },
-      "prompt_fidelity": "creator-stated"
-    }
-  },
-  {
-    "slug": "astra63-bughunt-105-real-bugs-bench",
-    "title": "A blind repair benchmark with 105 bugs across two codebases",
-    "title_zh": "Bug Hunt Bench 真实代码库 105 个 Bug 盲测 #1（64.7 分 $27.16，2× 快于 6.2、成本为 Fable 1/5）",
-    "category": "coding-agents",
-    "creator_handle": "@PawelHuryn",
-    "source_url": "https://x.com/PawelHuryn/status/2131505229463961958",
-    "prompt_text": "[Creator-stated benchmark protocol] Blind-graded real-work coding benchmark across 2 production repos with 105 replanted real bugs that frontier models missed in early 2026 (only fully fixed bugs score): GPT-6.3 Astra (max) ranked #1 with 64.7 for $27.16 (2x faster than 6.2 max's 62.7/$28.35), beating Gemini 4 Neon (60.4/$34.13) and Claude Fable 5.2 (58.0/$139.65).",
-    "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-bughunt-105-real-bugs-bench-c1ecea4bd760.webp",
-    "notes": "The benchmark author describes restoring 105 known bugs across two repositories and scoring complete fixes. The linked evaluation reports the result and cost of the run.",
-    "notes_zh": "脱离官方自吹的独立生产级盲测榜单：只认彻底修好的真实仓库 Bug，6.3 既拿第一又把单次评测成本压到 Fable 5.2 的五分之一。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": false,
-    "source_date": "2026-12-11",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "328dd0f9eaa9053824f8a83f2fed4732447b2dd70a57e2e19bfe0e2c5f52e0b3",
-    "source_platform": "x",
-    "author_name": "Paweł Huryn",
-    "interactive_demo_url": "https://bughunt.productcompass.pm",
-    "direct_video_url": "",
-    "media_type": "image",
-    "source_metadata": {
-      "category": "coding-agent",
-      "engines": [
-        "Coding Agent",
-        "Real-Repo Bug Fixing"
-      ],
-      "secondary_urls": [
-        "https://bughunt.productcompass.pm",
-        "https://x.com/PawelHuryn/status/2131530399620768067"
-      ],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/media/HZSgtD3XYAA9KjO?format=jpg&name=large",
-        "direct_video_url": null,
-        "interactive_demo_url": "https://bughunt.productcompass.pm",
-        "download_status": "direct-benchmark-chart-image-extracted",
-        "duration_or_runtime": "All 5 effort levels tested (low 50.3 → max 64.7)",
-        "engagement": "47K views · 513 likes · 40 reposts · 89 bookmarks (as of 2026-12-12)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-bughunt-105-real-bugs-bench-c1ecea4bd760.webp",
-        "cdn_webp_sha256": "c1ecea4bd7608bb0036a4bb93c71a2181fe9a02fef55aeb80e7ca0d8da135754"
-      },
-      "prompt_fidelity": "creator-stated"
-    }
-  },
-  {
-    "slug": "astra63-vox-official-migration-prompt",
-    "title": "Auditing agent instructions and media scripts for an Astra migration",
-    "title_zh": "开发者实操升级 Prompt：一键用 GPT-6.3 Astra 依据官方指南审计 AGENTS.md / Skills 与原生音视频脚本替换",
-    "category": "coding-agents",
-    "creator_handle": "@Voxyz_ai",
-    "source_url": "https://x.com/Voxyz_ai/status/2131467351472365956",
-    "prompt_text": "Read https://developers.openai.com/api/docs/guides/latest-model and review my AGENTS.md, skills, prompts and OpenAI API calls against it. Flag: 1. Broad formatting, coding style or frontend design rules the guide says to try removing. 2. Configs still using Pro or Ultrafast mode. 3. Rules that stop you midway for confirmation, or tasks with no way to verify the result. 4. Audio transcription or frame extraction scripts your native audio and video could replace. For each, quote my line and the guide's line, and give the smallest fix as a diff. List safety and permission changes separately. Show me first. Don't change anything yet.",
-    "prompt_status": "verbatim",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-vox-official-migration-prompt-5cecda0b3d34.webp",
-    "notes": "The published instruction asks the agent to review project guidance against the model migration guide and identify media scripts that could use native audio or video input.",
-    "notes_zh": "最适合开发者立刻复制运行的实用 Prompt：一键清理旧版过度约束规则、移除已下线的 Pro/Ultrafast 配置，并定位可被 6.3 原生音视频替代的抽帧/转写脚本。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": false,
-    "source_date": "2026-12-11",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "verbatim",
-    "prompt_sha256": "2f89ec7aa4ae7649d3c59c263542fc3bfbfa4906743c1eb4a66986bcfd23a838",
-    "source_platform": "x",
-    "author_name": "Vox",
-    "interactive_demo_url": "",
-    "direct_video_url": "",
-    "media_type": "image",
-    "source_metadata": {
-      "category": "coding-agent",
-      "engines": [
-        "Codex CLI",
-        "AGENTS.md / Prompt Migration"
-      ],
-      "secondary_urls": [
-        "https://x.com/Voxyz_ai/status/2131494233462960390"
-      ],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/media/HZR-yMTb0AA484C?format=png&name=large",
-        "direct_video_url": null,
-        "interactive_demo_url": null,
-        "download_status": "direct-image-extracted",
-        "duration_or_runtime": "Instant CLI migration workflow (`codex -c web_search=live`)",
-        "engagement": "Viral developer migration prompt (+10.1K views on companion animation prompt post)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-vox-official-migration-prompt-5cecda0b3d34.webp",
-        "cdn_webp_sha256": "5cecda0b3d34f9cb0440ef49201f9ccc2ef95f93a1ac11106c88cf078357909f"
-      },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kicad10-6h-hardware-pcb-e12c42ab088b.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-kicad10-6h-hardware-pcb-e12c42ab088b.webp",
+        "sha256": "e12c42ab088b2d44fe666e42b0e256c513b15e44d8408c3ebae45219f0effd8d",
+        "bytes": 108850,
+        "width": 1200,
+        "height": 493,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1457,7 +1346,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-davis7-3d-showcase-thread-55da945420b6.webp",
         "cdn_webp_sha256": "55da945420b67b9c657a44787b3b46d80d41fbe51d2be26456d03ce9ce24feab"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-davis7-3d-showcase-thread-55da945420b6.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-davis7-3d-showcase-thread-55da945420b6.webp",
+        "sha256": "55da945420b67b9c657a44787b3b46d80d41fbe51d2be26456d03ce9ce24feab",
+        "bytes": 83340,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1503,7 +1401,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-zombie-city-blender-threejs-a909d9cc6360.webp",
         "cdn_webp_sha256": "a909d9cc636021cf1fec53c69f178c3a035017946b7549feb524a6ecad6db7ee"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-zombie-city-blender-threejs-a909d9cc6360.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-zombie-city-blender-threejs-a909d9cc6360.webp",
+        "sha256": "a909d9cc636021cf1fec53c69f178c3a035017946b7549feb524a6ecad6db7ee",
+        "bytes": 105420,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1549,7 +1456,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-dark-fantasy-rpg-single-html-b3fa9bbb6483.webp",
         "cdn_webp_sha256": "b3fa9bbb6483f9b1fd7adcfbce2d28ee717fd98eb427c7f8e6922ee6d1c8d851"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-dark-fantasy-rpg-single-html-b3fa9bbb6483.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-dark-fantasy-rpg-single-html-b3fa9bbb6483.webp",
+        "sha256": "b3fa9bbb6483f9b1fd7adcfbce2d28ee717fd98eb427c7f8e6922ee6d1c8d851",
+        "bytes": 134440,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1595,7 +1511,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-1h11m-open-3d-world-html-a30e5cb24b31.webp",
         "cdn_webp_sha256": "a30e5cb24b31e9087659f902f153d0aa96e46661bba3d3680753d1c8d6b3cebe"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-1h11m-open-3d-world-html-a30e5cb24b31.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-1h11m-open-3d-world-html-a30e5cb24b31.webp",
+        "sha256": "a30e5cb24b31e9087659f902f153d0aa96e46661bba3d3680753d1c8d6b3cebe",
+        "bytes": 178998,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1640,7 +1565,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blacktide-pirate-threejs-11ecfd30a5ec.webp",
         "cdn_webp_sha256": "11ecfd30a5ecfd9421526cc9ac719aa2187aa98191a4f77bfe0bebdeffdce2b1"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blacktide-pirate-threejs-11ecfd30a5ec.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-blacktide-pirate-threejs-11ecfd30a5ec.webp",
+        "sha256": "11ecfd30a5ecfd9421526cc9ac719aa2187aa98191a4f77bfe0bebdeffdce2b1",
+        "bytes": 149854,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1685,7 +1619,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-200-gummy-bears-vs-fable-bf27cdbb771a.webp",
         "cdn_webp_sha256": "bf27cdbb771aecb717ed24fde451679cd2a0ecb5941fdef0628c7b5f92384d6f"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-200-gummy-bears-vs-fable-bf27cdbb771a.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-200-gummy-bears-vs-fable-bf27cdbb771a.webp",
+        "sha256": "bf27cdbb771aecb717ed24fde451679cd2a0ecb5941fdef0628c7b5f92384d6f",
+        "bytes": 51948,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1697,7 +1640,7 @@
     "source_url": "https://x.com/keegabit/status/2131476754468397559",
     "prompt_text": "[Creator-stated showcase — full verbatim prompt not published] 4K 3D visual showcase built and refined over 3 days of iterative collaboration with GPT-6.3 Astra.",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-6576190f4bce.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-663c180bdba9.webp",
     "notes": "First-party 3D & Blender record by @keegabit (3D Rendering, Long-Horizon Iteration). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 158,571 views · 2,647 likes · 100 reposts · 867 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "15.9万浏览 · 2.6K赞：代表长时间深度打磨后的 4K 电影级视觉上限。",
     "duration": "",
@@ -1730,7 +1673,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-6576190f4bce.webp",
         "cdn_webp_sha256": "6576190f4bce085911315ef97f1d0a5ce78112b145b3170306aeb40c3bc02201"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-663c180bdba9.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-keegabit-3day-3d-world-663c180bdba9.webp",
+        "sha256": "663c180bdba95ecb993632fc68311bbd4aaafbdac86d7b2dd87aba48f795f743",
+        "bytes": 124234,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-75.8s"
+      }
     }
   },
   {
@@ -1775,7 +1727,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-18min-fps-and-trailer-58709fa7eae0.webp",
         "cdn_webp_sha256": "58709fa7eae09351efbdbb1c92bbf64c4f94c60c30b27868fe16e7df04f191ae"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-18min-fps-and-trailer-58709fa7eae0.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-18min-fps-and-trailer-58709fa7eae0.webp",
+        "sha256": "58709fa7eae09351efbdbb1c92bbf64c4f94c60c30b27868fe16e7df04f191ae",
+        "bytes": 76076,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1821,7 +1782,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-japanese-castle-night-24m-3d2d497fc10b.webp",
         "cdn_webp_sha256": "3d2d497fc10ba949e3e80016be47b45aafa1f8589a37e1ac755f37f99a4ced11"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-japanese-castle-night-24m-3d2d497fc10b.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-japanese-castle-night-24m-3d2d497fc10b.webp",
+        "sha256": "3d2d497fc10ba949e3e80016be47b45aafa1f8589a37e1ac755f37f99a4ced11",
+        "bytes": 90052,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1866,7 +1836,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-pokemon-black-unity-remake-73391c217c6f.webp",
         "cdn_webp_sha256": "73391c217c6f6804f75a19b2edf0593831ae7ec6b3298be30480f15daf5e8e5e"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-pokemon-black-unity-remake-73391c217c6f.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-pokemon-black-unity-remake-73391c217c6f.webp",
+        "sha256": "73391c217c6f6804f75a19b2edf0593831ae7ec6b3298be30480f15daf5e8e5e",
+        "bytes": 130542,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1911,7 +1890,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-model-train-garage-3line-2aaf26fe0ece.webp",
         "cdn_webp_sha256": "2aaf26fe0ecee74dee18de95a7279697c8accbb8ff0f5d8c38813b4487b08ff7"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-model-train-garage-3line-2aaf26fe0ece.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-model-train-garage-3line-2aaf26fe0ece.webp",
+        "sha256": "2aaf26fe0ecee74dee18de95a7279697c8accbb8ff0f5d8c38813b4487b08ff7",
+        "bytes": 94744,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -1957,7 +1945,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-uno-mille-96-174kb-html-86dc5e123316.webp",
         "cdn_webp_sha256": "86dc5e1233161181c69b526a04ea7270672d612361d6764b4192f3a45e168b67"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-uno-mille-96-174kb-html-86dc5e123316.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-uno-mille-96-174kb-html-86dc5e123316.webp",
+        "sha256": "86dc5e1233161181c69b526a04ea7270672d612361d6764b4192f3a45e168b67",
+        "bytes": 78854,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2002,7 +1999,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-christmas-tree-3d-qr-72f0c6cd70d2.webp",
         "cdn_webp_sha256": "72f0c6cd70d2d7925f3d919555ddd45dab5794545ec435c1032a53277406f4cf"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-christmas-tree-3d-qr-72f0c6cd70d2.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-christmas-tree-3d-qr-72f0c6cd70d2.webp",
+        "sha256": "72f0c6cd70d2d7925f3d919555ddd45dab5794545ec435c1032a53277406f4cf",
+        "bytes": 45988,
+        "width": 1200,
+        "height": 692,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2049,7 +2055,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-51min-multiagent-scifi-webgl2-45fe4c06fe57.webp",
         "cdn_webp_sha256": "45fe4c06fe57ee190aae2a4376f4810386887b10a836701cd4f70e792bde6b11"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-51min-multiagent-scifi-webgl2-45fe4c06fe57.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-51min-multiagent-scifi-webgl2-45fe4c06fe57.webp",
+        "sha256": "45fe4c06fe57ee190aae2a4376f4810386887b10a836701cd4f70e792bde6b11",
+        "bytes": 173322,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2094,7 +2109,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-webgpu-tower-crowd-sim-8a2186b78a52.webp",
         "cdn_webp_sha256": "8a2186b78a526110ae4bf88fc0af834cbd475f250b136540b9d67e8f5c648cf8"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-webgpu-tower-crowd-sim-8a2186b78a52.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-webgpu-tower-crowd-sim-8a2186b78a52.webp",
+        "sha256": "8a2186b78a526110ae4bf88fc0af834cbd475f250b136540b9d67e8f5c648cf8",
+        "bytes": 178054,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2141,7 +2165,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-three-body-dual-vector-foil-d66835c87e97.webp",
         "cdn_webp_sha256": "d66835c87e97fb74feb5d04769be10cf45a4df2d5de38f70196f9f92f8b78402"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-three-body-dual-vector-foil-d66835c87e97.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-three-body-dual-vector-foil-d66835c87e97.webp",
+        "sha256": "d66835c87e97fb74feb5d04769be10cf45a4df2d5de38f70196f9f92f8b78402",
+        "bytes": 113896,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2153,7 +2186,7 @@
     "source_url": "https://x.com/hayashimon1/status/2131535987293728953",
     "prompt_text": "[Creator-stated workflow — Japanese] Used Blender MCP with GPT-6.3 Astra to animate a retro jukebox: supplied BGM only, and Astra autonomously synthesized and synced mechanical sound effects to the 3D motion without being asked.",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-bd8bf5c5ce35.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-e08844731fde.webp",
     "notes": "First-party 3D & Blender record by @hayashimon1 (Blender MCP, Auto SFX Sync). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 2,102 views · 44 likes · 3 reposts · 12 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "直击 Blender MCP 开发者痛点，且展示 6.3 Astra 主动补全动作同步音效的惊喜表现。",
     "duration": "",
@@ -2186,7 +2219,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-bd8bf5c5ce35.webp",
         "cdn_webp_sha256": "bd8bf5c5ce35abdaa0bfad38a580c76d0f89e8070ffda24cf7f8b77ce1f81640"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-e08844731fde.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-blender-mcp-jukebox-sfx-e08844731fde.webp",
+        "sha256": "e08844731fdefe2484d09ec4ed4dbbd8d57a83c5da1f88fd5fbfe3fe111dd3cd",
+        "bytes": 60414,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-13.6s"
+      }
     }
   },
   {
@@ -2232,7 +2274,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-5min-repo-to-launch-video-e56a0f4da239.webp",
         "cdn_webp_sha256": "e56a0f4da239c48ef97fde13df9d01474a51c3390dbd88d2aa84cfd36005c8cc"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-5min-repo-to-launch-video-e56a0f4da239.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-5min-repo-to-launch-video-e56a0f4da239.webp",
+        "sha256": "e56a0f4da239c48ef97fde13df9d01474a51c3390dbd88d2aa84cfd36005c8cc",
+        "bytes": 43120,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2279,7 +2330,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rust-wasm-webgpu-glass-physics-56038ca294f0.webp",
         "cdn_webp_sha256": "56038ca294f085a261b0f7a48f4a7e59b3b8425baf4cf62bcfd17caa3d67bf45"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rust-wasm-webgpu-glass-physics-56038ca294f0.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-rust-wasm-webgpu-glass-physics-56038ca294f0.webp",
+        "sha256": "56038ca294f085a261b0f7a48f4a7e59b3b8425baf4cf62bcfd17caa3d67bf45",
+        "bytes": 119052,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2291,7 +2351,7 @@
     "source_url": "https://x.com/nayuengin/status/2131508644986679510",
     "prompt_text": "まず画像生成で日本アニメ風の可愛い女の子を生成してください。 次に、その画像を手書きした場合のタイムラプス動画を完全に正しい順序で描画した動画を作ってください",
     "prompt_status": "verbatim",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-184c7a2d55f9.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-6aa3e7fd72d7.webp",
     "notes": "First-party Native Audio & Video record by @nayuengin (Image Generation, Procedural Drawing Timelapse). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 2,556,957 views · 3,972 likes · 560 reposts · 2,503 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "全网破 255 万浏览日语头号爆款，完整逐字原话 Prompt，展示惊人的绘画步骤逻辑拆解力。",
     "duration": "",
@@ -2324,7 +2384,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-184c7a2d55f9.webp",
         "cdn_webp_sha256": "184c7a2d55f9de4a039034053070688fab4fc18f2e3f8bb0a47d7217a5bc8f93"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-6aa3e7fd72d7.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-anime-handdrawn-timelapse-6aa3e7fd72d7.webp",
+        "sha256": "6aa3e7fd72d7144a39582ef395720fc505bb500581567fa5e479b7fd1dee9ddd",
+        "bytes": 118328,
+        "width": 1024,
+        "height": 1536,
+        "source_kind": "video-climax-frame-45.5s"
+      }
     }
   },
   {
@@ -2369,7 +2438,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-most-ai-slop-video-prompt-2e8fcd2d8306.webp",
         "cdn_webp_sha256": "2e8fcd2d83061fc5d16db094232aed56292c06654fda0bf613d80a1d3c21098d"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-most-ai-slop-video-prompt-2e8fcd2d8306.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-most-ai-slop-video-prompt-2e8fcd2d8306.webp",
+        "sha256": "2e8fcd2d83061fc5d16db094232aed56292c06654fda0bf613d80a1d3c21098d",
+        "bytes": 55072,
+        "width": 675,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2414,7 +2492,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sf6-match-auto-explainer-98d6efb9993f.webp",
         "cdn_webp_sha256": "98d6efb9993f7f99cbbbf1b4c6b7cf39ba3c7c6db6433d0015828591b466e093"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-sf6-match-auto-explainer-98d6efb9993f.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-sf6-match-auto-explainer-98d6efb9993f.webp",
+        "sha256": "98d6efb9993f7f99cbbbf1b4c6b7cf39ba3c7c6db6433d0015828591b466e093",
+        "bytes": 65070,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2459,7 +2546,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cpp-craig-federighi-animation-e6af4ddd1d12.webp",
         "cdn_webp_sha256": "e6af4ddd1d12008eda5c70a4d5e6d01b5b22629e092a2a950aac100877e87e4c"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cpp-craig-federighi-animation-e6af4ddd1d12.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-cpp-craig-federighi-animation-e6af4ddd1d12.webp",
+        "sha256": "e6af4ddd1d12008eda5c70a4d5e6d01b5b22629e092a2a950aac100877e87e4c",
+        "bytes": 59438,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2505,7 +2601,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cpp-32m-poly-19shot-film-369a2a9cd987.webp",
         "cdn_webp_sha256": "369a2a9cd987483528fc5334dcafc50d64628ea8dd34d1f0bba13256e3ab7fc9"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cpp-32m-poly-19shot-film-369a2a9cd987.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-cpp-32m-poly-19shot-film-369a2a9cd987.webp",
+        "sha256": "369a2a9cd987483528fc5334dcafc50d64628ea8dd34d1f0bba13256e3ab7fc9",
+        "bytes": 29454,
+        "width": 1200,
+        "height": 600,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2517,7 +2622,7 @@
     "source_url": "https://x.com/julianallchin/status/2131522474248642570",
     "prompt_text": "[Creator-stated showcase] Single-prompt procedural dubstep music track and visualizer created end-to-end by GPT-6.3 Astra.",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-1f1a3478a0c9.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-2f066cac502a.webp",
     "notes": "First-party Native Audio & Video record by @julianallchin (Native Audio Synthesis, Procedural Music). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 100,559 views · 1,459 likes · 91 reposts · 695 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "破 10 万浏览的音乐生成爆款，展示 6.3 在强节拍电子音色合成上的突破。",
     "duration": "",
@@ -2550,7 +2655,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-1f1a3478a0c9.webp",
         "cdn_webp_sha256": "1f1a3478a0c9379e791780da5686d266d9aa9bd6d27e1995d50da3d5943640df"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-2f066cac502a.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-one-prompt-dubstep-track-2f066cac502a.webp",
+        "sha256": "2f066cac502a5be3fdd937d1c561cf5ecf9508f72599a3fceb307d578b0b9c10",
+        "bytes": 26950,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-132.7s"
+      }
     }
   },
   {
@@ -2562,7 +2676,7 @@
     "source_url": "https://x.com/nayuengin/status/2131495293971832968",
     "prompt_text": "人類をテーマにした信じられないくらいエモい歌詞を書いて、SunoMCPで曲にしてみてください。あなたが良いと思った曲を採用してみてください。そしてそのMVまで作ってください。",
     "prompt_status": "verbatim",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-fd34e7720a03.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-e5212c665df1.webp",
     "notes": "First-party Native Audio & Video record by @nayuengin (MCP Tool Use, Audio-Synced MV). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 91,082 views · 816 likes · 102 reposts · 478 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "完整逐字原话 Prompt：端到端展示 Agent 自主创作 + MCP 调外部工具 + 听歌剪 MV 闭环。",
     "duration": "",
@@ -2595,7 +2709,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-fd34e7720a03.webp",
         "cdn_webp_sha256": "fd34e7720a03ab9c2668ed7f937ecdee43a2faeb57d7d479ad139e6793d381ed"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-e5212c665df1.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-lyrics-sunomcp-full-mv-e5212c665df1.webp",
+        "sha256": "e5212c665df1dde8b281721c48e2c9b51632ead27bad0d0a1e3e9045368be5bd",
+        "bytes": 47760,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-109.2s"
+      }
     }
   },
   {
@@ -2607,7 +2730,7 @@
     "source_url": "https://x.com/nayuengin/status/2131537966090866692",
     "prompt_text": "幻想即興曲のピアノロール動画を作ってください。正しい状態である必要があります。ピアノの音は物理モデリングして実際のグランドピアノに近い音で強弱も守ってください。",
     "prompt_status": "verbatim",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-69c5f8e11b97.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-3c2e265848e7.webp",
     "notes": "First-party Native Audio & Video record by @nayuengin (Physical Audio Modeling, Piano Roll Video). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 64,993 views · 817 likes · 104 reposts · 449 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "完整逐字原话 Prompt：不仅卷帘音符正确，还用代码物理建模逼近真实大钢琴强弱动态。",
     "duration": "",
@@ -2640,7 +2763,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-69c5f8e11b97.webp",
         "cdn_webp_sha256": "69c5f8e11b9721e4349d90f6cefbc13fbb158b1ea8a61011b9424781d610a8ca"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-3c2e265848e7.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-fantaisie-impromptu-piano-phys-3c2e265848e7.webp",
+        "sha256": "3c2e265848e7800da9d703ac7f7eb7cd63da73e78c2d55427afe1144e3b2a3c4",
+        "bytes": 48992,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-184.2s"
+      }
     }
   },
   {
@@ -2685,7 +2817,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gojo-blue-vfx-code-recreate-6b67174efac7.webp",
         "cdn_webp_sha256": "6b67174efac70c300a5def1318b419281072e5c77d262eaefdc55a6a106997ec"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gojo-blue-vfx-code-recreate-6b67174efac7.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-gojo-blue-vfx-code-recreate-6b67174efac7.webp",
+        "sha256": "6b67174efac70c300a5def1318b419281072e5c77d262eaefdc55a6a106997ec",
+        "bytes": 53682,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2730,7 +2871,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cinematic-hello-world-oneshot-181b1318c998.webp",
         "cdn_webp_sha256": "181b1318c998665cc033999f087dcf210b1c349b6b5c689c065a96099502993b"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cinematic-hello-world-oneshot-181b1318c998.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-cinematic-hello-world-oneshot-181b1318c998.webp",
+        "sha256": "181b1318c998665cc033999f087dcf210b1c349b6b5c689c065a96099502993b",
+        "bytes": 31640,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2776,7 +2926,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lanshu-pelican-4k-blackhole-ccff2274a280.webp",
         "cdn_webp_sha256": "ccff2274a28055e1e844e2dafafa456d0d4372f727c764098b3dafd9990a3755"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lanshu-pelican-4k-blackhole-ccff2274a280.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-lanshu-pelican-4k-blackhole-ccff2274a280.webp",
+        "sha256": "ccff2274a28055e1e844e2dafafa456d0d4372f727c764098b3dafd9990a3755",
+        "bytes": 102480,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2821,7 +2980,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-michaelskywal-188383-5d2ba4945b08.webp",
         "cdn_webp_sha256": "5d2ba4945b08ebb64258d1d157e532a92f8c2e7799df7e4a7760597fe831a1d3"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-michaelskywal-188383-5d2ba4945b08.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-michaelskywal-188383-5d2ba4945b08.webp",
+        "sha256": "5d2ba4945b08ebb64258d1d157e532a92f8c2e7799df7e4a7760597fe831a1d3",
+        "bytes": 120456,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2866,52 +3034,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-envoldev-032735-5753701b898e.webp",
         "cdn_webp_sha256": "5753701b898e08f3a4fa8503c43c905f551494d762145263b90f11eada39fc33"
       },
-      "prompt_fidelity": "creator-stated"
-    }
-  },
-  {
-    "slug": "astra63-openaidevs-725989",
-    "title": "Terminal-Bench 4.1 CLI task completion evaluation (OpenAI Developers)",
-    "title_zh": "Terminal-Bench 4.1 命令行任务官方基准表现（OpenAI Developers）",
-    "category": "coding-agents",
-    "creator_handle": "@OpenAIDevs",
-    "source_url": "https://x.com/OpenAIDevs/status/2131467795682725989",
-    "prompt_text": "[First-party creator post by @OpenAIDevs — full verbatim prompt not separately published] On Terminal-Bench 4.1, which measures how well models complete tasks in the CLI, Astra outperforms every other leading model tested at a lower cost per task.\n\nWith GPT-6.3 Astra, ChatGPT Plus, Pro and Business users get 3x as much usage as with GPT-6.2 Astra on the same plan.",
-    "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-725989-3300c484c839.webp",
-    "notes": "First-party Coding & C++ Cinema record by @OpenAIDevs (GPT-6.3 Astra, Code / Agent). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 79,049 views · 727 likes · 39 reposts · 65 bookmarks. Verified media: R2 WebP preview.",
-    "notes_zh": "一手实测高互动样本（79,049 views / 727 likes），完整保留原作者 X 原始出处与实时媒体资产。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": false,
-    "source_date": "2026-12-12",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "a8267d137ff8994922d4be47f46c92598507d5b3e73132e957ba7c89b80d926e",
-    "source_platform": "x",
-    "author_name": "OpenAI Developers",
-    "interactive_demo_url": "",
-    "direct_video_url": "",
-    "media_type": "image",
-    "source_metadata": {
-      "category": "coding-agent",
-      "engines": [
-        "GPT-6.3 Astra",
-        "Code / Agent"
-      ],
-      "secondary_urls": [],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/media/HZR-qgIb0AAnmer.jpg?name=orig",
-        "prompt_screenshot_urls": [],
-        "direct_video_url": null,
-        "interactive_demo_url": null,
-        "download_status": "direct-image-url-verified",
-        "duration_or_runtime": "First-party verified demo",
-        "engagement": "79,049 views · 727 likes · 39 reposts · 65 bookmarks (verified 2026-12-12)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-725989-3300c484c839.webp",
-        "cdn_webp_sha256": "3300c484c83965bc6b4314ae71bf731d4543aaac7ec1431eb810d9852f873bf2"
-      },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-envoldev-032735-5753701b898e.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-envoldev-032735-5753701b898e.webp",
+        "sha256": "5753701b898e08f3a4fa8503c43c905f551494d762145263b90f11eada39fc33",
+        "bytes": 109098,
+        "width": 675,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2956,7 +3088,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-maxblade-567106-864fb51bdd2c.webp",
         "cdn_webp_sha256": "864fb51bdd2c5312f03709a182df195f41acd99dfef047e71f9c6c0a821482c7"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-maxblade-567106-864fb51bdd2c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-maxblade-567106-864fb51bdd2c.webp",
+        "sha256": "864fb51bdd2c5312f03709a182df195f41acd99dfef047e71f9c6c0a821482c7",
+        "bytes": 118416,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -2968,7 +3109,7 @@
     "source_url": "https://x.com/OpenAIDevs/status/2131467829304320247",
     "prompt_text": "[First-party creator post by @OpenAIDevs — full verbatim prompt not separately published] With the new persistent mode in Codex and the API, set a deadline or let GPT-6.3 Astra work uninterrupted until the task is done.\n\nUse it to migrate a large codebase, simulate thousands of ways people might use your app, or take on projects that you’d normally stay up all night prompting without needing /goal.",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-25ae3ce2b32c.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-0bb90566734f.webp",
     "notes": "First-party Persistent Mode record by @OpenAIDevs (GPT-6.3 Astra, Code / Agent). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 67,960 views · 672 likes · 30 reposts · 97 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（67,960 views / 672 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -3001,7 +3142,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-25ae3ce2b32c.webp",
         "cdn_webp_sha256": "25ae3ce2b32c0801792d708a6a751d350d242bb4fd043cfb6325a2f36a8a83d2"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-0bb90566734f.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-openaidevs-320247-0bb90566734f.webp",
+        "sha256": "0bb90566734f06e13a7cc5426cc742fea0abdfa1bc3380ab9d61091e2ecaac32",
+        "bytes": 18832,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-11.2s"
+      }
     }
   },
   {
@@ -3013,7 +3163,7 @@
     "source_url": "https://x.com/emollick/status/2131471744556802165",
     "prompt_text": "[First-party creator post by @emollick — full verbatim prompt not separately published] I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 & is far more pleasant.\n\nFor a fun example, here it made a procedurally generated evolving fantasy city with an economy, individuals, quests, relationships & more.",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-b9f8328b17dd.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-58a111f306c0.webp",
     "notes": "First-party Coding & C++ Cinema record by @emollick (GPT-6.3 Astra, Code / Agent). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 55,623 views · 878 likes · 43 reposts · 264 bookmarks. Verified media: R2 WebP preview, source MP4, live interactive demo.",
     "notes_zh": "一手实测高互动样本（55,623 views / 878 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -3046,7 +3196,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-b9f8328b17dd.webp",
         "cdn_webp_sha256": "b9f8328b17dd74fe43039aa8e32e06fc84130687fca346c71235c30a078b8646"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-58a111f306c0.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-emollick-802165-58a111f306c0.webp",
+        "sha256": "58a111f306c0b59c6994c5ec942a62ff933c64baa246247977fe5d51fb7a352e",
+        "bytes": 120092,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-17.3s"
+      }
     }
   },
   {
@@ -3091,7 +3250,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-udiwertheimer-346511-530afd785cb8.webp",
         "cdn_webp_sha256": "530afd785cb861a44882815b990e57e0b7a729744ffc57adcd02fb083c6340fb"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-udiwertheimer-346511-530afd785cb8.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-udiwertheimer-346511-530afd785cb8.webp",
+        "sha256": "530afd785cb861a44882815b990e57e0b7a729744ffc57adcd02fb083c6340fb",
+        "bytes": 71236,
+        "width": 1200,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3136,7 +3304,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-233146-e039da585e9f.webp",
         "cdn_webp_sha256": "e039da585e9fc422d4c43e8840273b01ae5e28734176d34f3b5c5e044de19fc0"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-openaidevs-233146-e039da585e9f.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-openaidevs-233146-e039da585e9f.webp",
+        "sha256": "e039da585e9fc422d4c43e8840273b01ae5e28734176d34f3b5c5e044de19fc0",
+        "bytes": 36572,
+        "width": 1200,
+        "height": 670,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3181,7 +3358,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-venturetwins-154240-ac876bdf1825.webp",
         "cdn_webp_sha256": "ac876bdf182501775020753ccdbb5340667ad27903a6e87fe32e2e6c52f39859"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-venturetwins-154240-ac876bdf1825.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-venturetwins-154240-ac876bdf1825.webp",
+        "sha256": "ac876bdf182501775020753ccdbb5340667ad27903a6e87fe32e2e6c52f39859",
+        "bytes": 36496,
+        "width": 540,
+        "height": 960,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3226,7 +3412,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-universeice-662109-b4080e6e34ae.webp",
         "cdn_webp_sha256": "b4080e6e34aec8e9acbbe9711be06d05d409e2da550271ce2f9975436a6e70f8"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-universeice-662109-b4080e6e34ae.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-universeice-662109-b4080e6e34ae.webp",
+        "sha256": "b4080e6e34aec8e9acbbe9711be06d05d409e2da550271ce2f9975436a6e70f8",
+        "bytes": 70672,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3271,7 +3466,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-876799-e9a74051a6ab.webp",
         "cdn_webp_sha256": "e9a74051a6abe05a6d7bb54859250f7af9817333ce43f8f59bf1ffa48eaa7698"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-876799-e9a74051a6ab.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-nayuengin-876799-e9a74051a6ab.webp",
+        "sha256": "e9a74051a6abe05a6d7bb54859250f7af9817333ce43f8f59bf1ffa48eaa7698",
+        "bytes": 84488,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3316,52 +3520,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-envoldev-212154-82a79d10880d.webp",
         "cdn_webp_sha256": "82a79d10880dd0eff0bd2ad1c59ba8169b55b378285d7ca5889c0b2da0939173"
       },
-      "prompt_fidelity": "exact"
-    }
-  },
-  {
-    "slug": "astra63-turingou-010583",
-    "title": "One-shot interactive product onboarding flow built in Ultra mode",
-    "title_zh": "Ultra 模式一次直出交互式产品新手引导（Onboarding）流程",
-    "category": "coding-agents",
-    "creator_handle": "@turingou",
-    "source_url": "https://x.com/turingou/status/2131619679534010583",
-    "prompt_text": "[First-party creator post by @turingou — full verbatim prompt not separately published] 不可思议！6.3 Astra 利用 ultra 模式，One shot 把 onboarding 做成这样！",
-    "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-turingou-010583-9bd9035603bf.webp",
-    "notes": "First-party Coding & C++ Cinema record by @turingou (GPT-6.3 Astra, Code / Agent). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 24,376 views · 251 likes · 7 reposts · 87 bookmarks. Verified media: R2 WebP preview, source MP4.",
-    "notes_zh": "一手实测高互动样本（24,376 views / 251 likes），完整保留原作者 X 原始出处与实时媒体资产。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": false,
-    "source_date": "2026-12-12",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "177703b141d72f99b3e53f32f4d174540de85b10d7507238a91faea698f50ed5",
-    "source_platform": "x",
-    "author_name": "郭宇 guoyu.eth",
-    "interactive_demo_url": "",
-    "direct_video_url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/1320x2868/mJzDrRig_5NVKr3c.mp4?tag=29",
-    "media_type": "video",
-    "source_metadata": {
-      "category": "coding-agent",
-      "engines": [
-        "GPT-6.3 Astra",
-        "Code / Agent"
-      ],
-      "secondary_urls": [],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131619615864401920/img/iMRaNsoOdqoL6FuL.jpg",
-        "prompt_screenshot_urls": [],
-        "direct_video_url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/1320x2868/mJzDrRig_5NVKr3c.mp4?tag=29",
-        "interactive_demo_url": null,
-        "download_status": "direct-mp4-url-verified",
-        "duration_or_runtime": "First-party verified demo",
-        "engagement": "24,376 views · 251 likes · 7 reposts · 87 bookmarks (verified 2026-12-12)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-turingou-010583-9bd9035603bf.webp",
-        "cdn_webp_sha256": "9bd9035603bfeae18f6305f66a7a767b759321d8bfdfd1c8a1e21d91f64adf51"
-      },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-envoldev-212154-82a79d10880d.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-envoldev-212154-82a79d10880d.webp",
+        "sha256": "82a79d10880dd0eff0bd2ad1c59ba8169b55b378285d7ca5889c0b2da0939173",
+        "bytes": 146696,
+        "width": 1200,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3406,7 +3574,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cagyjan1-688254-d043701b8777.webp",
         "cdn_webp_sha256": "d043701b877724ea1f52977219c7c46d4129f2926b24f5b5dd652390618bb249"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-cagyjan1-688254-d043701b8777.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-cagyjan1-688254-d043701b8777.webp",
+        "sha256": "d043701b877724ea1f52977219c7c46d4129f2926b24f5b5dd652390618bb249",
+        "bytes": 37816,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3451,7 +3628,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-mrtacticalx-163321-2ce5ce756893.webp",
         "cdn_webp_sha256": "2ce5ce75689324b05e96c037ee7411cba164abcf3de7f6bb7c61c0484ccf7d36"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-mrtacticalx-163321-2ce5ce756893.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-mrtacticalx-163321-2ce5ce756893.webp",
+        "sha256": "2ce5ce75689324b05e96c037ee7411cba164abcf3de7f6bb7c61c0484ccf7d36",
+        "bytes": 56214,
+        "width": 1200,
+        "height": 641,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3496,7 +3682,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-j4kcdq-745298-ac79a005eb0c.webp",
         "cdn_webp_sha256": "ac79a005eb0cc370aed45518db610269f61a144000d215c694c98099d582eba5"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-j4kcdq-745298-ac79a005eb0c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-j4kcdq-745298-ac79a005eb0c.webp",
+        "sha256": "ac79a005eb0cc370aed45518db610269f61a144000d215c694c98099d582eba5",
+        "bytes": 30240,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3541,7 +3736,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-runtimesi-755529-fb8fd6587455.webp",
         "cdn_webp_sha256": "fb8fd6587455753bdd7366f3907eb6d89f9deb1f72c877642f742a23c3836a55"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-runtimesi-755529-fb8fd6587455.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-runtimesi-755529-fb8fd6587455.webp",
+        "sha256": "fb8fd6587455753bdd7366f3907eb6d89f9deb1f72c877642f742a23c3836a55",
+        "bytes": 34668,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3553,7 +3757,7 @@
     "source_url": "https://x.com/nayuengin/status/2131480155390656823",
     "prompt_text": "あなたの能力を誇示する形で2分程度の動画を作ってみてください。",
     "prompt_status": "verbatim",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-656823-1ec45a08cbdf.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-656823-f0b1e7f0471d.webp",
     "notes": "First-party Native Audio & Video record by @nayuengin (GPT-6.3 Astra, Native Audio/Video). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 14,818 views · 103 likes · 8 reposts · 35 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（14,818 views / 103 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -3586,7 +3790,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-656823-1ec45a08cbdf.webp",
         "cdn_webp_sha256": "1ec45a08cbdffe1af37fec2db8821e8f35b73ab8bf9a72442313af51b21e8284"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-656823-f0b1e7f0471d.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-nayuengin-656823-f0b1e7f0471d.webp",
+        "sha256": "f0b1e7f0471d011bc6d03089649159e1753a3a9314d7c2952d6b24d3dd93a006",
+        "bytes": 119694,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-81.6s"
+      }
     }
   },
   {
@@ -3631,7 +3844,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-mrtacticalx-655168-242b3319a433.webp",
         "cdn_webp_sha256": "242b3319a433563206b598770965cb897a575aa8069af84e329495264a30d51b"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-mrtacticalx-655168-242b3319a433.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-mrtacticalx-655168-242b3319a433.webp",
+        "sha256": "242b3319a433563206b598770965cb897a575aa8069af84e329495264a30d51b",
+        "bytes": 130078,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3676,7 +3898,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kentonvarda-314738-eddf1a49826c.webp",
         "cdn_webp_sha256": "eddf1a49826c88a1b52db0a7f89b9ba9629c32c3b52877a7f674bb01ace7a2b0"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kentonvarda-314738-eddf1a49826c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-kentonvarda-314738-eddf1a49826c.webp",
+        "sha256": "eddf1a49826c88a1b52db0a7f89b9ba9629c32c3b52877a7f674bb01ace7a2b0",
+        "bytes": 98362,
+        "width": 1200,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3721,7 +3952,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-samgcoder-605893-f6aca7cae631.webp",
         "cdn_webp_sha256": "f6aca7cae6318901c9f0e20a3ebf743d0c03d27fc9542bb23e2c6199f5edd8b1"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-samgcoder-605893-f6aca7cae631.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-samgcoder-605893-f6aca7cae631.webp",
+        "sha256": "f6aca7cae6318901c9f0e20a3ebf743d0c03d27fc9542bb23e2c6199f5edd8b1",
+        "bytes": 78882,
+        "width": 1200,
+        "height": 642,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3766,7 +4006,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-envoldev-261993-4e6b2355f18f.webp",
         "cdn_webp_sha256": "4e6b2355f18fd77e1d7813125e238f21ce00c3babb67cb0b83a165a2208b4195"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-envoldev-261993-4e6b2355f18f.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-envoldev-261993-4e6b2355f18f.webp",
+        "sha256": "4e6b2355f18fd77e1d7813125e238f21ce00c3babb67cb0b83a165a2208b4195",
+        "bytes": 145378,
+        "width": 1200,
+        "height": 1067,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3811,7 +4060,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-shenfanlaogou-209366-55d2ac39eec9.webp",
         "cdn_webp_sha256": "55d2ac39eec94006446e290607ffad24176a01562ceed35ecacf599ea71f710a"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-shenfanlaogou-209366-55d2ac39eec9.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-shenfanlaogou-209366-55d2ac39eec9.webp",
+        "sha256": "55d2ac39eec94006446e290607ffad24176a01562ceed35ecacf599ea71f710a",
+        "bytes": 77584,
+        "width": 1200,
+        "height": 616,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3856,7 +4114,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kawaiisamizu-864254-2e38a8eb0af4.webp",
         "cdn_webp_sha256": "2e38a8eb0af4259ee8706d911b12f36d50f4a3a75ed71009b4d7b6c56870fec3"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kawaiisamizu-864254-2e38a8eb0af4.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-kawaiisamizu-864254-2e38a8eb0af4.webp",
+        "sha256": "2e38a8eb0af4259ee8706d911b12f36d50f4a3a75ed71009b4d7b6c56870fec3",
+        "bytes": 70528,
+        "width": 658,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3901,7 +4168,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-0xrhinox-920130-c75d136a8134.webp",
         "cdn_webp_sha256": "c75d136a81345b2881cfa2cbdfd44157618b66d658f1e2fd4bdafd08491e7d7f"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-0xrhinox-920130-c75d136a8134.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-0xrhinox-920130-c75d136a8134.webp",
+        "sha256": "c75d136a81345b2881cfa2cbdfd44157618b66d658f1e2fd4bdafd08491e7d7f",
+        "bytes": 60762,
+        "width": 1066,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -3913,7 +4189,7 @@
     "source_url": "https://x.com/softpoo/status/2131603154680848591",
     "prompt_text": "[First-party creator post by @softpoo — full verbatim prompt not separately published] Astra 6.3 cooked tonight.  \n\nI always wanted to do time lapse of the Milky Way.\n\nI also gave \"taste test\" by having Astra vs neon come up with music styles for this scene, using my human taste I went with the Astra one, as you can hear on this video.\n\nHere's the prompt you can use to get simlar results (Extracted from my agent):\n\nCreate a standalone Vite + TypeScript + Three.js (WebGL2) real-time Milky Way Earth-rotation timelapse demo running at 60 FPS with zero external ...",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-b8c625e27588.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-31f045e3583e.webp",
     "notes": "First-party 3D Web Games & WebGL record by @softpoo (GPT-6.3 Astra, Three.js / WebGL). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 9,560 views · 46 likes · 4 reposts · 17 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（9,560 views / 46 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -3946,7 +4222,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-b8c625e27588.webp",
         "cdn_webp_sha256": "b8c625e2758871625a07622fb4483fbd1cfe30c809eee655923ae4a7c4b697e2"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-31f045e3583e.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-softpoo-848591-31f045e3583e.webp",
+        "sha256": "31f045e3583e2f2a4294b0cb35b3b9eef38bad8b8d86511c1b89a26211722b36",
+        "bytes": 97776,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-126.1s"
+      }
     }
   },
   {
@@ -3991,7 +4276,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-dimillian-555557-59b2d2eff27a.webp",
         "cdn_webp_sha256": "59b2d2eff27ae2dc817b1edabcd34baa6fa8ac5da95460335d8be15e97ca322e"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-dimillian-555557-59b2d2eff27a.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-dimillian-555557-59b2d2eff27a.webp",
+        "sha256": "59b2d2eff27ae2dc817b1edabcd34baa6fa8ac5da95460335d8be15e97ca322e",
+        "bytes": 128798,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4036,7 +4330,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-qwjcool-527348-8cf15838c154.webp",
         "cdn_webp_sha256": "8cf15838c154eb1b8666a226525b496e1e1e221cb20d1c389e4f74b34b79f82d"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-qwjcool-527348-8cf15838c154.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-qwjcool-527348-8cf15838c154.webp",
+        "sha256": "8cf15838c154eb1b8666a226525b496e1e1e221cb20d1c389e4f74b34b79f82d",
+        "bytes": 36010,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4081,7 +4384,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-xingbugengming-690014-e7c39c978f65.webp",
         "cdn_webp_sha256": "e7c39c978f65724258d6b4ae0c614b5c21c2295515859e3534d5442b399319e7"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-xingbugengming-690014-e7c39c978f65.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-xingbugengming-690014-e7c39c978f65.webp",
+        "sha256": "e7c39c978f65724258d6b4ae0c614b5c21c2295515859e3534d5442b399319e7",
+        "bytes": 135056,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4126,7 +4438,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rinaorc-282251-fdf66dc2a334.webp",
         "cdn_webp_sha256": "fdf66dc2a3340b1113b414cc5a15d2cbb8337e40a0557a68560f05e924c00f11"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rinaorc-282251-fdf66dc2a334.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-rinaorc-282251-fdf66dc2a334.webp",
+        "sha256": "fdf66dc2a3340b1113b414cc5a15d2cbb8337e40a0557a68560f05e924c00f11",
+        "bytes": 71946,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4171,7 +4492,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-servasyy-ai-881812-98655c042ce4.webp",
         "cdn_webp_sha256": "98655c042ce4c1f3d681e8c718a87d38fc83ac8f45a87c6724c277fe2fe00524"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-servasyy-ai-881812-98655c042ce4.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-servasyy-ai-881812-98655c042ce4.webp",
+        "sha256": "98655c042ce4c1f3d681e8c718a87d38fc83ac8f45a87c6724c277fe2fe00524",
+        "bytes": 183820,
+        "width": 1200,
+        "height": 1175,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4216,7 +4546,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-shenfanlaogou-771177-c73f80f8448b.webp",
         "cdn_webp_sha256": "c73f80f8448b220ee59e5fe8b3ba9e7645ed55542f0c4b0c1db23a2cedff0d63"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-shenfanlaogou-771177-c73f80f8448b.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-shenfanlaogou-771177-c73f80f8448b.webp",
+        "sha256": "c73f80f8448b220ee59e5fe8b3ba9e7645ed55542f0c4b0c1db23a2cedff0d63",
+        "bytes": 62468,
+        "width": 1200,
+        "height": 510,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4261,7 +4600,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-m-ferreira28-537843-d1430d73cdec.webp",
         "cdn_webp_sha256": "d1430d73cdec8cb17d3cc4ee7cd91efd878abdd1bdb78ce96287e9097addd6ea"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-m-ferreira28-537843-d1430d73cdec.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-m-ferreira28-537843-d1430d73cdec.webp",
+        "sha256": "d1430d73cdec8cb17d3cc4ee7cd91efd878abdd1bdb78ce96287e9097addd6ea",
+        "bytes": 44040,
+        "width": 900,
+        "height": 900,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4306,7 +4654,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-pettuswx-528944-29648132af5f.webp",
         "cdn_webp_sha256": "29648132af5f6d6db95de11222a52005e48fb1bcb48f68385b17740a82ad8af2"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-pettuswx-528944-29648132af5f.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-pettuswx-528944-29648132af5f.webp",
+        "sha256": "29648132af5f6d6db95de11222a52005e48fb1bcb48f68385b17740a82ad8af2",
+        "bytes": 129874,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4351,7 +4708,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-aehyok-933150-e92bad9fb3ea.webp",
         "cdn_webp_sha256": "e92bad9fb3ead566abba080df0fd4d6a81cf85663db5bba83ef8dc78b0d94840"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-aehyok-933150-e92bad9fb3ea.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-aehyok-933150-e92bad9fb3ea.webp",
+        "sha256": "e92bad9fb3ead566abba080df0fd4d6a81cf85663db5bba83ef8dc78b0d94840",
+        "bytes": 152196,
+        "width": 1200,
+        "height": 1194,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4396,7 +4762,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-084920-a1bd9026c33c.webp",
         "cdn_webp_sha256": "a1bd9026c33ced1f5c66ae7a176a3c146a4f0d48960f06345d84a76f4af89a08"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-084920-a1bd9026c33c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-leo114119-084920-a1bd9026c33c.webp",
+        "sha256": "a1bd9026c33ced1f5c66ae7a176a3c146a4f0d48960f06345d84a76f4af89a08",
+        "bytes": 57176,
+        "width": 1200,
+        "height": 544,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4441,7 +4816,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lanshu-592024-2b4598fe82e8.webp",
         "cdn_webp_sha256": "2b4598fe82e8241cca381148881cab7ce9a479cf08413243c64b3267eb316c73"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lanshu-592024-2b4598fe82e8.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-lanshu-592024-2b4598fe82e8.webp",
+        "sha256": "2b4598fe82e8241cca381148881cab7ce9a479cf08413243c64b3267eb316c73",
+        "bytes": 121518,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4486,7 +4870,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-xiangxiang103-616782-2e98e74d41ae.webp",
         "cdn_webp_sha256": "2e98e74d41aea9bac1e90ae859194c7318750befefff69b93a3655814b80bef9"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-xiangxiang103-616782-2e98e74d41ae.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-xiangxiang103-616782-2e98e74d41ae.webp",
+        "sha256": "2e98e74d41aea9bac1e90ae859194c7318750befefff69b93a3655814b80bef9",
+        "bytes": 93838,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4531,7 +4924,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-043231-409d255ce595.webp",
         "cdn_webp_sha256": "409d255ce595f73b8c8626491e951962f8c77dcb7cb903608048e1d3ee34ddcc"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-043231-409d255ce595.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-nayuengin-043231-409d255ce595.webp",
+        "sha256": "409d255ce595f73b8c8626491e951962f8c77dcb7cb903608048e1d3ee34ddcc",
+        "bytes": 299034,
+        "width": 1200,
+        "height": 1800,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4543,7 +4945,7 @@
     "source_url": "https://x.com/_adishj/status/2131587424883212452",
     "prompt_text": "[First-party creator post by @_adishj — full verbatim prompt not separately published] GPT-6.3 Astra is the first model I've seen cook Opus 5.5 on visual design. \n\nthis was made in 1 prompt using the @motion_so harness.👇",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-43a202546988.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-f1db6d70ae8c.webp",
     "notes": "First-party Coding & C++ Cinema record by @_adishj (GPT-6.3 Astra, Code / Agent). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 5,443 views · 118 likes · 5 reposts · 74 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（5,443 views / 118 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -4576,7 +4978,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-43a202546988.webp",
         "cdn_webp_sha256": "43a202546988335350731c76c3e8cc4cb4c5c0d8d24853b8fee57adb495d7c8d"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-f1db6d70ae8c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-adishj-212452-f1db6d70ae8c.webp",
+        "sha256": "f1db6d70ae8c70615d95ae6ee9a8375b3c20344d7840ea3bca9c6abf9dd7cce4",
+        "bytes": 18984,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-12.2s"
+      }
     }
   },
   {
@@ -4621,52 +5032,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nickadobos-271162-2060d26f3fdf.webp",
         "cdn_webp_sha256": "2060d26f3fdfb635fba17b4c6a8dbb05f2eaa8d69582208bd724dddd82dbda31"
       },
-      "prompt_fidelity": "creator-stated"
-    }
-  },
-  {
-    "slug": "astra63-kyono-gf-213401",
-    "title": "French early-access 3D WebGL animation test",
-    "title_zh": "法语区早测：3D WebGL 动画场景生成",
-    "category": "blender-3d-cinematic",
-    "creator_handle": "@Kyono_GF",
-    "source_url": "https://x.com/Kyono_GF/status/2131525632362213401",
-    "prompt_text": "[First-party creator post by @Kyono_GF — full verbatim prompt not separately published] J’ai accès à ChatGPT Astra 6.3. \nJe crée une animation avec lui et je trouve qu’elle est meilleure que la Motion 3D, que me fait Claude habituellement. Du coup je montre ça à Claude, qui n’a pas du tout kiffé. Du coup il m’a fait une animation similaire en beaucoup moins de temps",
-    "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kyono-gf-213401-e05ef7ada60d.webp",
-    "notes": "First-party 3D Web Games & WebGL record by @Kyono_GF (GPT-6.3 Astra, Three.js / WebGL). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 4,965 views · 164 likes · 8 reposts · 11 bookmarks. Verified media: R2 WebP preview, source MP4.",
-    "notes_zh": "一手实测高互动样本（4,965 views / 164 likes），完整保留原作者 X 原始出处与实时媒体资产。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": true,
-    "source_date": "2026-12-12",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "31bde7dafda8d47dfd9f68c2366c8a7c93e9a248ec03567ef29e4d9cae76757d",
-    "source_platform": "x",
-    "author_name": "Kyono GF",
-    "interactive_demo_url": "",
-    "direct_video_url": "https://video.twimg.com/tweet_video/HZSzQxqW4AAF6k9.mp4",
-    "media_type": "video",
-    "source_metadata": {
-      "category": "3d-webgl",
-      "engines": [
-        "GPT-6.3 Astra",
-        "Three.js / WebGL"
-      ],
-      "secondary_urls": [],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/HZSzQxqW4AAF6k9.jpg",
-        "prompt_screenshot_urls": [],
-        "direct_video_url": "https://video.twimg.com/tweet_video/HZSzQxqW4AAF6k9.mp4",
-        "interactive_demo_url": null,
-        "download_status": "direct-mp4-url-verified",
-        "duration_or_runtime": "First-party verified demo",
-        "engagement": "4,965 views · 164 likes · 8 reposts · 11 bookmarks (verified 2026-12-12)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kyono-gf-213401-e05ef7ada60d.webp",
-        "cdn_webp_sha256": "e05ef7ada60d001813ea826455612e4cf441f3426caa2e9706ad0f887b924058"
-      },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nickadobos-271162-2060d26f3fdf.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-nickadobos-271162-2060d26f3fdf.webp",
+        "sha256": "2060d26f3fdfb635fba17b4c6a8dbb05f2eaa8d69582208bd724dddd82dbda31",
+        "bytes": 158580,
+        "width": 675,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4711,7 +5086,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-193778-445c304eedda.webp",
         "cdn_webp_sha256": "445c304eeddacf6cca073aa2b2c207c19bb884d2d7457798b4c7ed44c9e3d6b3"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-193778-445c304eedda.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-nayuengin-193778-445c304eedda.webp",
+        "sha256": "445c304eeddacf6cca073aa2b2c207c19bb884d2d7457798b4c7ed44c9e3d6b3",
+        "bytes": 154282,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4756,7 +5140,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-super-nius-456082-541625807fed.webp",
         "cdn_webp_sha256": "541625807fedd8c9d5b07435f98ff86616d5e46001a29be092f23c013e2bc786"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-super-nius-456082-541625807fed.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-super-nius-456082-541625807fed.webp",
+        "sha256": "541625807fedd8c9d5b07435f98ff86616d5e46001a29be092f23c013e2bc786",
+        "bytes": 87274,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4801,7 +5194,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-oragnes-339366-b48cc6cc93f5.webp",
         "cdn_webp_sha256": "b48cc6cc93f52e87c76c835c3cdd27bfafc147593e82f48191ec3b3f2c5c863e"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-oragnes-339366-b48cc6cc93f5.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-oragnes-339366-b48cc6cc93f5.webp",
+        "sha256": "b48cc6cc93f52e87c76c835c3cdd27bfafc147593e82f48191ec3b3f2c5c863e",
+        "bytes": 47266,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4846,7 +5248,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-midori-tatsuta-305510-49406b6542db.webp",
         "cdn_webp_sha256": "49406b6542dbaa6bd17a4848d45f95978a8b178023028a76ab9e5817af3a8199"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-midori-tatsuta-305510-49406b6542db.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-midori-tatsuta-305510-49406b6542db.webp",
+        "sha256": "49406b6542dbaa6bd17a4848d45f95978a8b178023028a76ab9e5817af3a8199",
+        "bytes": 67680,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4891,7 +5302,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-densitylucky-340545-f300f87d01a2.webp",
         "cdn_webp_sha256": "f300f87d01a298a37ceb11fe8bd9da97b44c0e41aea597442375610346a5703d"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-densitylucky-340545-f300f87d01a2.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-densitylucky-340545-f300f87d01a2.webp",
+        "sha256": "f300f87d01a298a37ceb11fe8bd9da97b44c0e41aea597442375610346a5703d",
+        "bytes": 90602,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4936,7 +5356,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-midori-tatsuta-188871-7920d97e2234.webp",
         "cdn_webp_sha256": "7920d97e22348d86eea7257d5e88b7c8e7dd77ef6ac51ffb87d08bd0d0cf80bf"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-midori-tatsuta-188871-7920d97e2234.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-midori-tatsuta-188871-7920d97e2234.webp",
+        "sha256": "7920d97e22348d86eea7257d5e88b7c8e7dd77ef6ac51ffb87d08bd0d0cf80bf",
+        "bytes": 66240,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -4981,7 +5410,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gyutei-4koma-735608-56be116451e0.webp",
         "cdn_webp_sha256": "56be116451e0d06cbc3566e5cafcb7fce146d6b2f6bac01332eb9576348b9e4c"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gyutei-4koma-735608-56be116451e0.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-gyutei-4koma-735608-56be116451e0.webp",
+        "sha256": "56be116451e0d06cbc3566e5cafcb7fce146d6b2f6bac01332eb9576348b9e4c",
+        "bytes": 40048,
+        "width": 985,
+        "height": 1312,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5026,7 +5464,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-711128-033722922e82.webp",
         "cdn_webp_sha256": "033722922e8232c15f442fdb0d622a49ea8db227304b8c6ad54a1b3e1ee93abc"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-711128-033722922e82.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-leo114119-711128-033722922e82.webp",
+        "sha256": "033722922e8232c15f442fdb0d622a49ea8db227304b8c6ad54a1b3e1ee93abc",
+        "bytes": 101614,
+        "width": 1200,
+        "height": 546,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5038,7 +5485,7 @@
     "source_url": "https://x.com/GKev1n/status/2131537011441819711",
     "prompt_text": "[First-party creator post by @GKev1n — full verbatim prompt not separately published] 震惊！！！瘫坐！！！\n\n卧槽，这是 GPT 7 吧？？？\n\n感觉 GPT-6.3 Astra 风格完全改掉了啊？？\n\n这 3D 鹈鹕骑单车，这要不是我自己跑的，我都不敢相信，哈哈哈哈，这 3D 能力有点超标了…\n\n OpenAI 他们是不是在这个模型上整体改变了训练架构，这太强了吧？？",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-aad319dd71c2.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-98cd96f28d06.webp",
     "notes": "First-party 3D Web Games & WebGL record by @GKev1n (GPT-6.3 Astra, Three.js / WebGL). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 3,497 views · 14 likes · 0 reposts · 1 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（3,497 views / 14 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -5071,7 +5518,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-aad319dd71c2.webp",
         "cdn_webp_sha256": "aad319dd71c218833b55a889aea3fa50f38d661adb0f1980e1e0c089c653084d"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-98cd96f28d06.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-gkev1n-819711-98cd96f28d06.webp",
+        "sha256": "98cd96f28d06f12ac631c806bd21f4eb8fb90ef32b3a1182901af6689dffba5b",
+        "bytes": 15956,
+        "width": 640,
+        "height": 360,
+        "source_kind": "video-climax-frame-9.0s"
+      }
     }
   },
   {
@@ -5116,7 +5572,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-dannypostma-265194-357ce30d3ee8.webp",
         "cdn_webp_sha256": "357ce30d3ee86ed8cd422580f7c2ccdd997fa210ec316f5ba72d3300797118bd"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-dannypostma-265194-357ce30d3ee8.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-dannypostma-265194-357ce30d3ee8.webp",
+        "sha256": "357ce30d3ee86ed8cd422580f7c2ccdd997fa210ec316f5ba72d3300797118bd",
+        "bytes": 73440,
+        "width": 1200,
+        "height": 750,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5161,7 +5626,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gabrielchua-840666-48152cd99aff.webp",
         "cdn_webp_sha256": "48152cd99aff9d76a21065ab8085d3f33fc2cda0290a544fc5cfe890d1ee0bf8"
       },
-      "prompt_fidelity": "exact"
+      "prompt_fidelity": "exact",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gabrielchua-840666-48152cd99aff.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-gabrielchua-840666-48152cd99aff.webp",
+        "sha256": "48152cd99aff9d76a21065ab8085d3f33fc2cda0290a544fc5cfe890d1ee0bf8",
+        "bytes": 90168,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5173,7 +5647,7 @@
     "source_url": "https://x.com/nayuengin/status/2131482349670166902",
     "prompt_text": "[First-party creator post by @nayuengin — full verbatim prompt not separately published] さらに 6.3 Astra。\n今度はHTMLで作ることを前提にしてプロンプトを打ったパターン！\n\nプロンプト:\n単一の HTML ファイルだけで動く、映画のようなコードアニメーションを作ってください。外部ライブラリ・外部ファイルは使わず、ブラウザで開いてすぐ再生が始まること。\n\n題材：『夜の嵐の海を進む帆船』\n- 0〜10秒： 真っ暗な嵐の海。稲妻が一瞬だけ帆船を照らす。雨と波しぶきのパーティクル\n- 10〜25秒： 嵐が強まり、巨大な波に船が翻弄される。カメラが船に寄っていく\n- 25〜40秒： 雲が割れ、朝日が差す。海が金色に輝き、船は穏やかな海へ。空には鳥\n- 40〜50秒： 引きのカメラで全体像。光の粒が舞って、静かに終わる\n\nCanvas か WebGL で、反射・グロー・奥行きのあるパーティクル・カメラワークまで作り込むこと。60fps を目標にすること。長さは約50秒、ループさせずに終わること。",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-5d3dba60c95f.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-20ee2f41d033.webp",
     "notes": "First-party 3D Web Games & WebGL record by @nayuengin (GPT-6.3 Astra, Three.js / WebGL). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 3,271 views · 37 likes · 1 reposts · 11 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（3,271 views / 37 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -5206,7 +5680,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-5d3dba60c95f.webp",
         "cdn_webp_sha256": "5d3dba60c95f90deb0f8f2edc42b52e9fe9441ae7d5d248086d3c9a2972bebb0"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-20ee2f41d033.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-nayuengin-166902-20ee2f41d033.webp",
+        "sha256": "20ee2f41d033a981f5943d94525865b389cf5a04cf1a05a115b4acdd1c203c52",
+        "bytes": 50774,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-39.4s"
+      }
     }
   },
   {
@@ -5251,7 +5734,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-juanjovn-466546-e41cf7084966.webp",
         "cdn_webp_sha256": "e41cf7084966a81cef8465773ec3edb35318177b0137df637cccedbe075827ec"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-juanjovn-466546-e41cf7084966.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-juanjovn-466546-e41cf7084966.webp",
+        "sha256": "e41cf7084966a81cef8465773ec3edb35318177b0137df637cccedbe075827ec",
+        "bytes": 24608,
+        "width": 1200,
+        "height": 503,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5296,7 +5788,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-super-nius-621746-3e8a702916eb.webp",
         "cdn_webp_sha256": "3e8a702916eb027039e3a1e873b264562947bdf8a78df9383b91db9e831f565e"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-super-nius-621746-3e8a702916eb.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-super-nius-621746-3e8a702916eb.webp",
+        "sha256": "3e8a702916eb027039e3a1e873b264562947bdf8a78df9383b91db9e831f565e",
+        "bytes": 60334,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5341,7 +5842,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-xujennyc-104017-5d873de16be8.webp",
         "cdn_webp_sha256": "5d873de16be8e0dc5026f420487cdfde6429a19d79f2c6599ffe28912715aa52"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-xujennyc-104017-5d873de16be8.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-xujennyc-104017-5d873de16be8.webp",
+        "sha256": "5d873de16be8e0dc5026f420487cdfde6429a19d79f2c6599ffe28912715aa52",
+        "bytes": 68348,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5386,7 +5896,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-stargridcompass-258700-02f06137408c.webp",
         "cdn_webp_sha256": "02f06137408ca7ccaec68073a717f8bdf2e0b3e6ee75e6429e61ebc272837f7a"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-stargridcompass-258700-02f06137408c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-stargridcompass-258700-02f06137408c.webp",
+        "sha256": "02f06137408ca7ccaec68073a717f8bdf2e0b3e6ee75e6429e61ebc272837f7a",
+        "bytes": 175438,
+        "width": 900,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5431,7 +5950,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-stargridcompass-042355-7351ba5f586c.webp",
         "cdn_webp_sha256": "7351ba5f586cdfd0ef443fce5bb481011c37fe750e34c7745bd9d628a0314633"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-stargridcompass-042355-7351ba5f586c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-stargridcompass-042355-7351ba5f586c.webp",
+        "sha256": "7351ba5f586cdfd0ef443fce5bb481011c37fe750e34c7745bd9d628a0314633",
+        "bytes": 66962,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5476,7 +6004,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ivanfioravanti-724616-34337600d4df.webp",
         "cdn_webp_sha256": "34337600d4df648d3c0d9a8ebb2bf521aa81613ba6539a98b4f00f06e7cdf733"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ivanfioravanti-724616-34337600d4df.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-ivanfioravanti-724616-34337600d4df.webp",
+        "sha256": "34337600d4df648d3c0d9a8ebb2bf521aa81613ba6539a98b4f00f06e7cdf733",
+        "bytes": 44870,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5521,7 +6058,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ldt0545-768567-17c7da5012fd.webp",
         "cdn_webp_sha256": "17c7da5012fd7b8796e28311772fa2c2e270547f976340debfbb7f6ea4fbacd6"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ldt0545-768567-17c7da5012fd.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-ldt0545-768567-17c7da5012fd.webp",
+        "sha256": "17c7da5012fd7b8796e28311772fa2c2e270547f976340debfbb7f6ea4fbacd6",
+        "bytes": 85634,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5566,7 +6112,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-maxxrubin-733796-4179d5cf825b.webp",
         "cdn_webp_sha256": "4179d5cf825b4d37d2c2d8e7a496c419ef7c8cc588e59bd8d06b86533f8d6e70"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-maxxrubin-733796-4179d5cf825b.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-maxxrubin-733796-4179d5cf825b.webp",
+        "sha256": "4179d5cf825b4d37d2c2d8e7a496c419ef7c8cc588e59bd8d06b86533f8d6e70",
+        "bytes": 78812,
+        "width": 1000,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5611,7 +6166,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gavinpurcell-374681-3775b6711536.webp",
         "cdn_webp_sha256": "3775b6711536a190832a9f67ce4d558c736b2ea7b4a9ff6fef2261ccf3456aae"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-gavinpurcell-374681-3775b6711536.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-gavinpurcell-374681-3775b6711536.webp",
+        "sha256": "3775b6711536a190832a9f67ce4d558c736b2ea7b4a9ff6fef2261ccf3456aae",
+        "bytes": 50586,
+        "width": 675,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5623,7 +6187,7 @@
     "source_url": "https://x.com/Rainandust/status/2131604873250754778",
     "prompt_text": "[First-party creator post by @Rainandust — full verbatim prompt not separately published] GPT-6.3 Astra花了15min画的《千里江山图》\n\n纯手绘的演示过程已经能达到这种程度了吗😭",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-eb1229a016b3.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-d9a043da79b6.webp",
     "notes": "First-party Native Audio & Video record by @Rainandust (GPT-6.3 Astra, Native Audio/Video). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 2,097 views · 16 likes · 0 reposts · 5 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（2,097 views / 16 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -5656,7 +6220,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-eb1229a016b3.webp",
         "cdn_webp_sha256": "eb1229a016b3b140e57c6aaec24d6762565449eb9d9d199143c7d977c3e516f2"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-d9a043da79b6.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-rainandust-754778-d9a043da79b6.webp",
+        "sha256": "d9a043da79b6016150fb112569856072132360369ca32c25d0b327f011347418",
+        "bytes": 149050,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-104.5s"
+      }
     }
   },
   {
@@ -5701,7 +6274,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-justin1219666-093070-83b61731c4f9.webp",
         "cdn_webp_sha256": "83b61731c4f9596397917225818305fe984722350a220785f0d62d981740c052"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-justin1219666-093070-83b61731c4f9.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-justin1219666-093070-83b61731c4f9.webp",
+        "sha256": "83b61731c4f9596397917225818305fe984722350a220785f0d62d981740c052",
+        "bytes": 53716,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5746,7 +6328,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-simonsmith-104305-ed2a1b1cc991.webp",
         "cdn_webp_sha256": "ed2a1b1cc99146f7d4b3a6ed343c0eb9a801c7a5665265bc781a8d06e73e2956"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-simonsmith-104305-ed2a1b1cc991.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-simonsmith-104305-ed2a1b1cc991.webp",
+        "sha256": "ed2a1b1cc99146f7d4b3a6ed343c0eb9a801c7a5665265bc781a8d06e73e2956",
+        "bytes": 30762,
+        "width": 1080,
+        "height": 1080,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5791,7 +6382,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-densitylucky-079207-ec7b949efeff.webp",
         "cdn_webp_sha256": "ec7b949efeff1a2bf9f33ab052986613a251414c4a9ddcd7c4dac0a4edfc247b"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-densitylucky-079207-ec7b949efeff.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-densitylucky-079207-ec7b949efeff.webp",
+        "sha256": "ec7b949efeff1a2bf9f33ab052986613a251414c4a9ddcd7c4dac0a4edfc247b",
+        "bytes": 92270,
+        "width": 1200,
+        "height": 900,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5836,7 +6436,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-densitylucky-653599-4d5dab2a5a12.webp",
         "cdn_webp_sha256": "4d5dab2a5a12ee27ed7379085cefe8598a5b48640b0a58b796f00fc0c2d1454f"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-densitylucky-653599-4d5dab2a5a12.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-densitylucky-653599-4d5dab2a5a12.webp",
+        "sha256": "4d5dab2a5a12ee27ed7379085cefe8598a5b48640b0a58b796f00fc0c2d1454f",
+        "bytes": 48246,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5881,7 +6490,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-talkaboutdesign-665906-6cd47548cfe3.webp",
         "cdn_webp_sha256": "6cd47548cfe32d3cdb8d26930f1d57e537e8e9cbfe19e2d25e824c0205477c2d"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-talkaboutdesign-665906-6cd47548cfe3.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-talkaboutdesign-665906-6cd47548cfe3.webp",
+        "sha256": "6cd47548cfe32d3cdb8d26930f1d57e537e8e9cbfe19e2d25e824c0205477c2d",
+        "bytes": 72068,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -5893,7 +6511,7 @@
     "source_url": "https://x.com/laopai1990/status/2131555778867966182",
     "prompt_text": "[First-party creator post by @laopai1990 — full verbatim prompt not separately published] GPT-6.3 Astra 水墨龙，\n\nOne Shot，纯代码直出\n\n跟之前灰测的效果，确实很接近，\n\nOpenAI 的语料库对🐲的理解很到位啊。",
     "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-laopai1990-966182-4b5b77c8b45b.webp",
+    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-laopai1990-966182-07a6e6aaef47.webp",
     "notes": "First-party Coding & C++ Cinema record by @laopai1990 (GPT-6.3 Astra, Code / Agent). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 1,712 views · 31 likes · 0 reposts · 1 bookmarks. Verified media: R2 WebP preview, source MP4.",
     "notes_zh": "一手实测高互动样本（1,712 views / 31 likes），完整保留原作者 X 原始出处与实时媒体资产。",
     "duration": "",
@@ -5926,52 +6544,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-laopai1990-966182-4b5b77c8b45b.webp",
         "cdn_webp_sha256": "4b5b77c8b45b562bcbf82f5fbe3f879547a531ffc4b849008a05152ddb34b3ca"
       },
-      "prompt_fidelity": "creator-stated"
-    }
-  },
-  {
-    "slug": "astra63-riba2534-741592",
-    "title": "Cyberpunk 2077 rainy-night 3D city flythrough with traffic, reflections, and synth score (playable)",
-    "title_zh": "《赛博朋克 2077》雨夜 3D 城市漫游（原创建筑、车流、反射与电子配乐，可玩）",
-    "category": "blender-3d-cinematic",
-    "creator_handle": "@riba2534",
-    "source_url": "https://x.com/riba2534/status/2131520232036741592",
-    "prompt_text": "[First-party creator post by @riba2534 — full verbatim prompt not separately published] #GPT63Astra 品了一下这一代的 GPT-6.3 Astra，总结来看 总体非常惊艳，尤其是在3D能力这块非常突出，，做相关的事情做的很快，Opus5.5 如果用一小时的话 它可能需要用20分钟就干完了. 下面是我做的一些case :\n-  《赛博朋克 2077》城市漫游，制作了原创建筑模型、动态车流、飞行汽车、雨夜反射、光影效果和电子配乐。\n-  3D枪战游戏，这个花了21分钟, 相比之下Opus5.5 大概用了 1小时，画面不如这个精细\n-   开放世界类GTA6游戏，用时基本半个小时，可玩性和丰富度提升都比较大\n\n长程任务方面，新关键字 `/persistent`  启动持续模式， ，和老关键字 goal 相比，关键差异在于：\n- 谁决定继续：/goal（Goal 模式）每轮结束后，由 harness 插一条提醒，把模型拉回来接着做；持续模式由模型在同一轮里自己决定还要不要继续、什么时候收尾。\n- 反馈怎么处理：Goal 模式的反馈要等到下一轮才处理；持续模式在同一轮里吸收反馈，然后接着推进没做完的部分。\n- 预算方式：Goa...",
-    "prompt_status": "creator-stated",
-    "media_preview": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-riba2534-741592-42834bb03d9a.webp",
-    "notes": "First-party 3D Web Games & WebGL record by @riba2534 (GPT-6.3 Astra, Three.js / WebGL). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 1,709 views · 17 likes · 0 reposts · 1 bookmarks. Verified media: R2 WebP preview, live interactive demo.",
-    "notes_zh": "一手实测高互动样本（1,709 views / 17 likes），完整保留原作者 X 原始出处与实时媒体资产。",
-    "duration": "",
-    "clock_budget": "",
-    "is_3d_featured": true,
-    "source_date": "2026-12-12",
-    "model_id": "gpt-6.3-astra",
-    "prompt_type": "creator-stated",
-    "prompt_sha256": "8fd2e77e682d33b50dbfd68087378adedb28e4485a7ce10d0af128447f3f50d8",
-    "source_platform": "x",
-    "author_name": "riba2534",
-    "interactive_demo_url": "https://gpt-astra-6-3-cyberpunk2077.riba2534.cn",
-    "direct_video_url": "",
-    "media_type": "interactive",
-    "source_metadata": {
-      "category": "3d-webgl",
-      "engines": [
-        "GPT-6.3 Astra",
-        "Three.js / WebGL"
-      ],
-      "secondary_urls": [],
-      "media_details": {
-        "preview_thumbnail_url": "https://pbs.twimg.com/media/HZSoetWaAAAM6Dq.jpg?name=orig",
-        "prompt_screenshot_urls": [],
-        "direct_video_url": null,
-        "interactive_demo_url": "https://gpt-astra-6-3-cyberpunk2077.riba2534.cn",
-        "download_status": "direct-image-url-verified",
-        "duration_or_runtime": "First-party verified demo",
-        "engagement": "1,709 views · 17 likes · 0 reposts · 1 bookmarks (verified 2026-12-12)",
-        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-riba2534-741592-42834bb03d9a.webp",
-        "cdn_webp_sha256": "42834bb03d9a29adf9bd11fbcefe44050cbcf94f376189a76a9f3ad5757693a5"
-      },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-laopai1990-966182-07a6e6aaef47.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-laopai1990-966182-07a6e6aaef47.webp",
+        "sha256": "07a6e6aaef477411a52184362de46d6525b37205e394b5c3664d6a3f6965f124",
+        "bytes": 54068,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "video-climax-frame-9.0s"
+      }
     }
   },
   {
@@ -6016,7 +6598,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leotohyama-392165-9c87a06a9ac3.webp",
         "cdn_webp_sha256": "9c87a06a9ac3ab054d764c420e6e8826a25e9bb293dbd23b5951e980a8cbcd04"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leotohyama-392165-9c87a06a9ac3.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-leotohyama-392165-9c87a06a9ac3.webp",
+        "sha256": "9c87a06a9ac3ab054d764c420e6e8826a25e9bb293dbd23b5951e980a8cbcd04",
+        "bytes": 75532,
+        "width": 675,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -6061,7 +6652,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kingbootoshi-602316-0bc136f651ca.webp",
         "cdn_webp_sha256": "0bc136f651ca6b696f96513e8f8d07a0586087d3677050ca3383153067833050"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-kingbootoshi-602316-0bc136f651ca.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-kingbootoshi-602316-0bc136f651ca.webp",
+        "sha256": "0bc136f651ca6b696f96513e8f8d07a0586087d3677050ca3383153067833050",
+        "bytes": 102248,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -6106,7 +6706,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-soyukke-game-467304-f8cef556d1b1.webp",
         "cdn_webp_sha256": "f8cef556d1b11b51a63c1dfbb35d47fa8cdc7a69b4215ca6f4a4f17a94de63a6"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-soyukke-game-467304-f8cef556d1b1.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-soyukke-game-467304-f8cef556d1b1.webp",
+        "sha256": "f8cef556d1b11b51a63c1dfbb35d47fa8cdc7a69b4215ca6f4a4f17a94de63a6",
+        "bytes": 80074,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -6151,7 +6760,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-342231-d8550bd952e1.webp",
         "cdn_webp_sha256": "d8550bd952e1a92c9394f0ffdf9ed44afff87331f4c3e28f94b0865ab2d0f77f"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-342231-d8550bd952e1.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-leo114119-342231-d8550bd952e1.webp",
+        "sha256": "d8550bd952e1a92c9394f0ffdf9ed44afff87331f4c3e28f94b0865ab2d0f77f",
+        "bytes": 49194,
+        "width": 1200,
+        "height": 542,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -6196,7 +6814,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-371648-81f739371e8d.webp",
         "cdn_webp_sha256": "81f739371e8d8a8e7a670f9c23f3b01cef4129ef080d9cf807feca850a6356c8"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-371648-81f739371e8d.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-leo114119-371648-81f739371e8d.webp",
+        "sha256": "81f739371e8d8a8e7a670f9c23f3b01cef4129ef080d9cf807feca850a6356c8",
+        "bytes": 21430,
+        "width": 654,
+        "height": 370,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -6241,7 +6868,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lepadphone-032057-d6aa7c830c11.webp",
         "cdn_webp_sha256": "d6aa7c830c1199672d1c722cc85b21649328cf0a9d69f0254cf7148b71da6536"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-lepadphone-032057-d6aa7c830c11.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-lepadphone-032057-d6aa7c830c11.webp",
+        "sha256": "d6aa7c830c1199672d1c722cc85b21649328cf0a9d69f0254cf7148b71da6536",
+        "bytes": 86200,
+        "width": 1200,
+        "height": 675,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -6286,7 +6922,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ignattoo-422144-8857efe6e93c.webp",
         "cdn_webp_sha256": "8857efe6e93cfabecb05f52fc78a06f3ac6ecd686c4b1940ecc1901ea0ed6dac"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-ignattoo-422144-8857efe6e93c.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-ignattoo-422144-8857efe6e93c.webp",
+        "sha256": "8857efe6e93cfabecb05f52fc78a06f3ac6ecd686c4b1940ecc1901ea0ed6dac",
+        "bytes": 80530,
+        "width": 960,
+        "height": 1200,
+        "source_kind": "thumbnail"
+      }
     }
   },
   {
@@ -6331,7 +6976,16 @@
         "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-776937-883394b889ec.webp",
         "cdn_webp_sha256": "883394b889ecab1f3a2d816975e1efd140554a3743e6203e4eb48eb24f656ed6"
       },
-      "prompt_fidelity": "creator-stated"
+      "prompt_fidelity": "creator-stated",
+      "cdn_media": {
+        "cdn_webp_url": "https://cdn.beatapi.io/prompt-gallery/gpt-6-3-astra/astra63-leo114119-776937-883394b889ec.webp",
+        "r2_key": "prompt-gallery/gpt-6-3-astra/astra63-leo114119-776937-883394b889ec.webp",
+        "sha256": "883394b889ecab1f3a2d816975e1efd140554a3743e6203e4eb48eb24f656ed6",
+        "bytes": 184040,
+        "width": 1078,
+        "height": 820,
+        "source_kind": "thumbnail"
+      }
     }
   }
 ]
