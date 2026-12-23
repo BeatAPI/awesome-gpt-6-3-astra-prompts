@@ -137,3 +137,5 @@ In OpenCode v2 use `@opencode/ai/providers/openai-compatible/responses` with mod
 [awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) · [awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) · [gpt-6-3-astra-api](https://github.com/BeatAPI/gpt-6-3-astra-api) · [gpt-6-3-astra-mcp](https://github.com/BeatAPI/gpt-6-3-astra-mcp) · [n8n-nodes-gpt-6-3-astra](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra)
 
 [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [API Reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Contributing](./CONTRIBUTING.md) · [License](./LICENSE.md)
+
+[Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Compare workflows](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts)

@@ -72,7 +72,7 @@ for (const file of files) {
     }
     const u = new URL(href);
     if (u.hostname === 'beatapi.io') {
-      assert(ALLOWED_BEATAPI_PATHS.has(u.pathname), 'Unexpected beatapi.io path ' + u.pathname + ' in ' + file);
+      assert(ALLOWED_BEATAPI_PATHS.has(u.pathname) || (file === 'README.md' && ['/veo-3.1-api', '/blog/google-flow-api'].includes(u.pathname)), 'Unexpected beatapi.io path ' + u.pathname + ' in ' + file);
       assert.equal(u.searchParams.get('utm_campaign'), repo);
       assert.equal(u.searchParams.get('utm_source'), 'github');
       assert.equal(u.searchParams.get('utm_medium'), file.startsWith('prompts/') ? 'detail' : 'readme');
