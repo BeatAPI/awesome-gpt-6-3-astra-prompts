@@ -36,4 +36,4 @@ SHA-256 · `5583f6266f27839c36e72a4d71d208340bcd3f7022f8d51d8db7d8f0e082f1fe`
 
 First-party 3D Web Games & WebGL record by @venturetwins (GPT-6.3 Astra, Three.js / WebGL). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 41,621 views · 639 likes · 29 reposts · 470 bookmarks. Verified media: R2 WebP preview, source MP4.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

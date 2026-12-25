@@ -252,7 +252,7 @@ function readme(zh) {
     nav,
     (zh ? `[在线画廊](${galleryUrl}) · [API 文档](${apiUrl})` : `[Interactive Gallery](${galleryUrl}) · [API Reference](${apiUrl})`) +
       ' · [Contributing](./CONTRIBUTING.md) · [License](./LICENSE.md)',
-    !zh && '[Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Compare workflows](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts)',
+    !zh && '[Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Compare workflows](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)',
   ]
     .filter(Boolean)
     .join('\n\n') + '\n';

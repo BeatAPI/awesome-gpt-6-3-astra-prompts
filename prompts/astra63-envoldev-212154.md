@@ -27,4 +27,4 @@ SHA-256 · `62d4f7fcfa2770445e9f8ed0d84e94397f73244a653eed050f969dc421ca6af6`
 
 First-party Coding & C++ Cinema record by @EnvolDev (GPT-6.3 Astra, Code / Agent). Documents a source-stated cost and runtime benchmark without a separately published verbatim prompt. Observed engagement as of 2026-12-12: 26,319 views · 110 likes · 6 reposts · 29 bookmarks. Verified media: R2 WebP preview, source MP4.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

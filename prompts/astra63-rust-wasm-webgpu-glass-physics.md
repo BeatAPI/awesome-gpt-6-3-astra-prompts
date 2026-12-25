@@ -28,4 +28,4 @@ SHA-256 · `4277a723ac8ac432edab5db1bb1e74b33c1903bf96ac26d2a4da7486a4c4927e`
 
 First-party 3D Web Games & WebGL record by @notf (Rust, WebAssembly, WebGPU, Rapier Physics). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 784 views · 5 likes · 0 reposts · 3 bookmarks. Verified media: R2 WebP preview, source MP4, live interactive demo.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

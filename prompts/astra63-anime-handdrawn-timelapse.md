@@ -24,4 +24,4 @@ SHA-256 · `3cbe675c7d2fd3a385f4898a50551d4f32f4b0afadd2eb6baaa8305e5bc3f213`
 
 First-party Native Audio & Video record by @nayuengin (Image Generation, Procedural Drawing Timelapse). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 2,556,957 views · 3,972 likes · 560 reposts · 2,503 bookmarks. Verified media: R2 WebP preview, source MP4.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

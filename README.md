@@ -1,10 +1,10 @@
-<p align="center"><a href="https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts"><img src="./assets/readme-hero.webp" alt="Awesome GPT-6.3 Astra Prompts" width="100%"></a></p>
+<p align="center"><a href="https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts"><img src="./assets/readme-hero.webp" alt="Awesome GPT-6.3 Astra Prompts" width="100%"></a></p>
 
 # Awesome GPT-6.3 Astra Prompts
 
 A visually curated gallery of **128 GPT-6.3 Astra showcases and prompts** across Blender 3D, WebGL games, native audio/video, coding cinema, and Persistent Mode — plus **9 reproducible engineering blueprints**. Every entry includes a verified finished-frame preview and links straight to the original creator post.
 
-[Browse Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [3D Hub](https://github.com/BeatAPI/awesome-3d-prompts) · [简体中文](./README.zh-CN.md)
+[Browse Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [3D Hub](https://github.com/BeatAPI/awesome-3d-prompts) · [简体中文](./README.zh-CN.md)
 
 [Featured (18)](#visual-wall) · [3D & Blender (19)](#3d-blender) · [3D Web Games & WebGL (33)](#3d-webgl) · [Native Audio & Video (20)](#native-av) · [Coding & C++ Cinema (35)](#coding-agent) · [Persistent Mode (3)](#persistent-mode) · [Blueprints (9)](#blueprints)
 
@@ -107,7 +107,7 @@ A visually curated gallery of **128 GPT-6.3 Astra showcases and prompts** across
 <details>
 <summary><strong>GPT-6.3 Astra API Pricing & Client Setup (Optional)</strong></summary>
 
-Context **1.05M**, max output **128K**, model ID `gpt-6.3-astra` (`/v1/responses` recommended; `/v1/chat/completions` supported). USD per 1M tokens as of 12 December 2026 (BeatAPI is 1/4 of OpenAI Standard). Grab a key on **[GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts)**:
+Context **1.05M**, max output **128K**, model ID `gpt-6.3-astra` (`/v1/responses` recommended; `/v1/chat/completions` supported). USD per 1M tokens as of 12 December 2026 (BeatAPI is 1/4 of OpenAI Standard). Grab a key on **[GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)**:
 
 | Input tier | Schedule | Uncached input | Cached input | Cache write | Output |
 |---|---|---:|---:|---:|---:|
@@ -136,6 +136,6 @@ In OpenCode v2 use `@opencode/ai/providers/openai-compatible/responses` with mod
 
 [awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) · [awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) · [gpt-6-3-astra-api](https://github.com/BeatAPI/gpt-6-3-astra-api) · [gpt-6-3-astra-mcp](https://github.com/BeatAPI/gpt-6-3-astra-mcp) · [n8n-nodes-gpt-6-3-astra](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra)
 
-[Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [API Reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Contributing](./CONTRIBUTING.md) · [License](./LICENSE.md)
+[Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [API Reference](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Contributing](./CONTRIBUTING.md) · [License](./LICENSE.md)
 
-[Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Compare workflows](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Google Flow API alternative (Veo 3.1)](https://beatapi.io/veo-3.1-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Compare workflows](https://beatapi.io/blog/google-flow-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)
