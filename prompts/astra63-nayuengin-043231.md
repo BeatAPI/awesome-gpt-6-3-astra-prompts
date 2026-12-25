@@ -28,4 +28,4 @@ SHA-256 · `660a34575769cd13a24c0c093d482c0acf1a00cd5d9b0dbcecd7acd9b2d4a338`
 
 First-party Coding & C++ Cinema record by @nayuengin (GPT-6.3 Astra, Code / Agent). Summarizes the workflow and observed output from the creator post; full verbatim prompt was not separately published. Observed engagement as of 2026-12-12: 5,456 views · 53 likes · 5 reposts · 14 bookmarks. Verified media: R2 WebP preview.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

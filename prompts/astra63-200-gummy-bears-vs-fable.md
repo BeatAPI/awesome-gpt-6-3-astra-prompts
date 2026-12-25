@@ -24,4 +24,4 @@ SHA-256 · `68a48efcb8bc3d1be103f7ca6c68fd2c8c60f9b617ff285250d4242ab792ea3f`
 
 First-party 3D & Blender record by @0xRhinoX (3D Physics Simulation, Model Benchmark). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 297,785 views · 423 likes · 30 reposts · 474 bookmarks. Verified media: R2 WebP preview, source MP4.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

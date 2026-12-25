@@ -1,10 +1,10 @@
-<p align="center"><a href="https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts"><img src="./assets/readme-hero.webp" alt="Awesome GPT-6.3 Astra Prompts" width="100%"></a></p>
+<p align="center"><a href="https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts"><img src="./assets/readme-hero.webp" alt="Awesome GPT-6.3 Astra Prompts" width="100%"></a></p>
 
 # Awesome GPT-6.3 Astra Prompts 中文版
 
 人工逐帧筛选的 **128 条 GPT-6.3 Astra 视觉实测案例与提示词**，覆盖 Blender 3D、WebGL 游戏、原生音视频、纯代码电影与 Persistent Mode，另附 **9 套原创工程复现蓝图**。每条均配永久高清成品图并直链原作者原帖。
 
-[在线交互画廊](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [3D 专题主仓](https://github.com/BeatAPI/awesome-3d-prompts) · [English](./README.md)
+[在线交互画廊](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [3D 专题主仓](https://github.com/BeatAPI/awesome-3d-prompts) · [English](./README.md)
 
 [精选大片 (18)](#visual-wall) · [3D 与 Blender (19)](#3d-blender) · [3D 网页游戏与 WebGL (33)](#3d-webgl) · [原生音视频与多模态 (20)](#native-av) · [编程 Agent 与纯代码电影 (35)](#coding-agent) · [Persistent Mode 长程任务 (3)](#persistent-mode) · [工程蓝图 (9)](#blueprints)
 
@@ -107,7 +107,7 @@
 <details>
 <summary><strong>GPT-6.3 Astra API 价格与客户端接入速查（可选展开）</strong></summary>
 
-上下文 **1.05M**，最大输出 **128K**，模型 ID `gpt-6.3-astra`（推荐 `/v1/responses`，兼容 `/v1/chat/completions`）。以下为 2026-12-12 美元 / 100 万 tokens 口径（BeatAPI 为 OpenAI 标准对照价 1/4），前往 **[GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts)** 获取 Key：
+上下文 **1.05M**，最大输出 **128K**，模型 ID `gpt-6.3-astra`（推荐 `/v1/responses`，兼容 `/v1/chat/completions`）。以下为 2026-12-12 美元 / 100 万 tokens 口径（BeatAPI 为 OpenAI 标准对照价 1/4），前往 **[GPT-6.3 Astra API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)** 获取 Key：
 
 | 输入档位 | 口径 | 普通输入 | 缓存命中 | 缓存写入 | 输出 |
 |---|---|---:|---:|---:|---:|
@@ -136,4 +136,4 @@ OpenCode v2 使用 `@opencode/ai/providers/openai-compatible/responses`，模型
 
 [awesome-gpt-6-3-astra-prompts](https://github.com/BeatAPI/awesome-gpt-6-3-astra-prompts) · [awesome-3d-prompts](https://github.com/BeatAPI/awesome-3d-prompts) · [gpt-6-3-astra-api](https://github.com/BeatAPI/gpt-6-3-astra-api) · [gpt-6-3-astra-mcp](https://github.com/BeatAPI/gpt-6-3-astra-mcp) · [n8n-nodes-gpt-6-3-astra](https://github.com/BeatAPI/n8n-nodes-gpt-6-3-astra)
 
-[在线画廊](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [API 文档](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Contributing](./CONTRIBUTING.md) · [License](./LICENSE.md)
+[在线画廊](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [API 文档](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Contributing](./CONTRIBUTING.md) · [License](./LICENSE.md)

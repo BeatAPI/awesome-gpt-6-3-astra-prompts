@@ -24,4 +24,4 @@ SHA-256 · `721fbdcb91a544d063a409eaf7c100bb3e718816e6fd5cc49b6698311bfdbfc0`
 
 First-party 3D & Blender record by @bryann2k (Blender, Repo-Aware Video, ElevenLabs). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 1,402 views · 13 likes · 1 reposts · 12 bookmarks. Verified media: R2 WebP preview, source MP4.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

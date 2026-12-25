@@ -24,4 +24,4 @@ SHA-256 · `a6ab685cc68a8c00f922b8a4774afdfd29b3cc16b096da642073f9ab6aa86bea`
 
 First-party Native Audio & Video record by @MatthewBerman (Native Video & Audio, Creative Direction). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 518,032 views · 7,396 likes · 336 reposts · 1,744 bookmarks. Verified media: R2 WebP preview, source MP4.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)

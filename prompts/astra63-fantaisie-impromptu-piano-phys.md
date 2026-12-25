@@ -24,4 +24,4 @@ SHA-256 · `34a812222e94e9f64bd9533b47a757b89034b9210b6da20b0668ef34df588f71`
 
 First-party Native Audio & Video record by @nayuengin (Physical Audio Modeling, Piano Roll Video). Discloses a verbatim prompt from the original post. Observed engagement as of 2026-12-12: 64,993 views · 817 likes · 104 reposts · 449 bookmarks. Verified media: R2 WebP preview, source MP4.
 
-[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-gpt-6-3-astra-prompts)
+[Back to the gallery](../README.md) · [Interactive Gallery](https://beatapi.io/gpt-6-3-astra-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts) · [Model API](https://beatapi.io/gpt-6-3-astra-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-gpt-6-3-astra-prompts)
